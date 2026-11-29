@@ -1,4 +1,7 @@
 # plus-membership Specification
+- **Feature Map Section:** `plus-membership`
+- **Personas:** @persona:experienced-trainer
+
 
 ## Purpose
 Decides whether the user currently has LeadMate Plus, so features reserved for Plus can ask one place and the paywall can grant it.

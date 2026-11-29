@@ -1,4 +1,7 @@
 # billing-revenuecat Specification
+- **Feature Map Section:** `billing-revenuecat`
+- **Personas:** @persona:experienced-trainer
+
 
 ## Purpose
 Provides native in-app subscription billing via RevenueCat, synchronizing store purchases and active Plus entitlements with Supabase user accounts while maintaining offline continuity.

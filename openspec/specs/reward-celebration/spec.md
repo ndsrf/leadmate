@@ -1,4 +1,7 @@
 # reward-celebration Specification
+- **Feature Map Section:** `reward-celebration`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 Rewards good handling with stars and short celebrations at the moments that matter, while keeping rewards tied to handling quality and never to time spent, taps or fear of loss.

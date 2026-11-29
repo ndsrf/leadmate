@@ -1,4 +1,7 @@
 # theory-lessons Specification
+- **Feature Map Section:** `theory-lessons`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 

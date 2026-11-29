@@ -1,4 +1,7 @@
 # sync-combo Specification
+- **Feature Map Section:** `sync-combo`
+- **Personas:** @persona:experienced-trainer
+
 
 ## Purpose
 Defines the "Sintonía" sync combo that rewards smooth, curved Slack-leash handling with arcade-style game feel and Debrief telemetry.

@@ -1,4 +1,7 @@
 # onboarding-funnel Specification
+- **Feature Map Section:** `onboarding-funnel`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 Defines the first-run experience: a welcome, a taste of the problem on the real simulation, then a short Diagnostic and a personalized Walk Plan, and only after the first Stage a registration prompt and the soft paywall.

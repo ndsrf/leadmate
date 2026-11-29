@@ -1,4 +1,7 @@
 # close-leash-exercises Specification
+- **Feature Map Section:** `close-leash-exercises`
+- **Personas:** @persona:reactive-dog-handler
+
 
 ## Purpose
 

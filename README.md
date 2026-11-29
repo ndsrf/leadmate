@@ -35,7 +35,7 @@ and the odd skateboarder. We are building the fix.
 
 ## Status
 
-Terms (Handler, Dog, Stage, Tension Ratio, Poste, Marker…) follow [`GLOSSARY.md`](GLOSSARY.md).
+Terms (Handler, Dog, Stage, Tension Ratio, Poste, Marker…) follow [`docs/glossary.md`](docs/glossary.md) and [`GLOSSARY.md`](GLOSSARY.md).
 
 `base-leadmate` is the first playable slice: one Stage, a walk to a final waypoint where a skateboarder
 Distractor makes the Dog fixate, and a Marker to press when the Dog disengages. `training-loop-and-learning`
@@ -44,6 +44,44 @@ persists, Arousal-driven Fixation, Equipment, the Cue and Voice Packs. `engageme
 four Worlds, solid Boundaries with corner leash wraps and Visual Shields, the Reaction Tiers (Calm, Alert,
 Reactive) with dog vocalizations, Sintonía, Go Sniff, the second Cue ("Leave It"), the Walk Diary with the
 daily Streak and "El Paseo del Día" (Daily Stage).
+
+## AI-Native Engineering & Context Architecture
+
+LeadMate is developed following an **enforceable, deterministic AI-native engineering workflow**. Context, guardrails, verification, and living specifications exist as version-controlled code rather than stale prose.
+
+```mermaid
+flowchart LR
+    A["1. Explore & Propose<br/>Specs · Glossary · grill-with-docs"] --> B["2. Guardrailed Apply<br/>Hook · lint-docs · tsc"]
+    B --> C["3. Multi-Layer Verify<br/>Unit · Sim Purity · Baseline Parity"]
+    C --> D["4. Review & Archive<br/>Two-axis code-review · CODEOWNERS"]
+    D --> E["5. Evals & Telemetry<br/>PostHog Telemetry · Content Validation"]
+```
+
+### 1. Three-Tier Documentation Taxonomy
+
+1. **Tier 1 — In-Repo Source of Truth (Distilled & Enforceable):**
+   - **Product & Domain:** [`docs/feature-map.md`](docs/feature-map.md) (1:1 anchor to living specs), [`docs/glossary.md`](docs/glossary.md) (canonical terms + banned synonyms), [`docs/personas.md`](docs/personas.md) (`@persona:` tags), [`docs/non-goals.md`](docs/non-goals.md), [`openspec/specs/`](openspec/specs/) (60 living specifications).
+   - **Security & Metrics:** [`docs/security-boundaries.md`](docs/security-boundaries.md) (data classification, PII hygiene), [`docs/metrics-taxonomy.md`](docs/metrics-taxonomy.md) (canonical outcome events).
+   - **Architecture & Rules:** [`AGENTS.md`](AGENTS.md) (operating rules & gates), [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`docs/adr/`](docs/adr/) (37+ architecture decision records), [`docs/error-catalog.md`](docs/error-catalog.md), [`docs/runbooks/`](docs/runbooks/).
+2. **Tier 2 — Auto-Generated Views (Never Maintained by Hand):**
+   - Single-file simulation bundle (`bundle/dist/index.html`), compiled HUD tokens (`bundle/src/tokens.generated.ts`), embedded simulation wrapper (`src/shell/simHtml.generated.ts`), and baseline verification hashes (`src/shell/content/baselineHashes.generated.ts`).
+3. **Tier 3 — External Enterprise Systems (Fluid, Operational, Commercial):**
+   - Kept out of Git to preserve agent context bandwidth (Jira/Linear issue trackers, raw research decks, app store analytics, cloud monitoring).
+
+### 2. Two-Ring Guardrails
+
+- **Ring 1 — Pre-Tool Hooks & Git Protection (Before Execution):**
+  - [`.agents/hooks/pre-tool-guard.sh`](.agents/hooks/pre-tool-guard.sh) intercepts tool calls before execution. It prevents reward hacking by blocking edits to verification harnesses (`scripts/capture-portrait-evidence.mjs`, `scripts/content-validate.mjs`, `test/`) without explicit human approval (`ALLOW_VERIFY_EDIT=1`), and blocks creating spec folders that are not anchored in `docs/feature-map.md`.
+  - [`.github/CODEOWNERS`](.github/CODEOWNERS) enforces review on core specifications, docs, hooks, and verification scripts.
+  - [`.cursorignore`](.cursorignore) and [`.claudeignore`](.claudeignore) shield agent context windows from archived specs, caches, and large media.
+- **Ring 2 — Static Analysis & Quality Gates (After Write):**
+  - **Doc Linting (`npm run lint:docs`):** Enforces 1:1 bi-directional parity between `docs/feature-map.md` and `openspec/specs/`, checks that all specs cite defined `@persona:` tags, and rejects banned synonyms from `docs/glossary.md`.
+  - **Type Safety (`npm run typecheck`):** Strict TypeScript validation across both the React Native Expo shell and the Phaser 3 bundle.
+  - **Pure Simulation Invariants (`src/sim/purity.test.ts`):** Guarantees zero DOM, zero React Native, and zero unseeded randomness in `src/sim/`.
+
+### 3. Agent Operating Rules
+
+Every agent operating in this repository must follow [`AGENTS.md`](AGENTS.md) and pass all gates in `npm run check` before changes are considered done. Pull requests must use [`.github/pull_request_template.md`](.github/pull_request_template.md) with explicit **AI Assistance** disclosures and verification evidence.
 
 ## Layout
 

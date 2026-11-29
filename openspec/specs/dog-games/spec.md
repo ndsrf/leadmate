@@ -1,4 +1,7 @@
 # dog-games Specification
+- **Feature Map Section:** `dog-games`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 

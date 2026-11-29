@@ -1,4 +1,7 @@
 # lesson-animations Specification
+- **Feature Map Section:** `lesson-animations`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 Gives theory Lessons short animations of our own, in the style of the Lesson illustrations, hosted outside the app bundle and fetched only when the user plays them, together with the prompt book used to produce them.

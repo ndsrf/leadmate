@@ -1,4 +1,7 @@
 # mission-day-skip Specification
+- **Feature Map Section:** `mission-day-skip`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 Lets LeadMate Plus members skip the day-long wait of a Mission and keep progressing, while making sure every skipped Mission is still checked in on a real walk before its World is completed.

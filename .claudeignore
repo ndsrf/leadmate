@@ -1,0 +1,15 @@
+# Exclude archived changes to prevent agent context pollution
+openspec/changes/archive/**
+openspec/changes/**/art/**
+
+# Exclude build output, bundles, caches
+bundle/dist/**
+.expo/**
+assets/content/media/**
+node_modules/**
+.git/**
+
+# Test artifacts and traces
+coverage/**
+*.log
+traces/*.jsonl

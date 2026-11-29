@@ -1,4 +1,7 @@
 # world-progression Specification
+- **Feature Map Section:** `world-progression`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 Defines the four-world progression map, environment boundary collision, multi-cue pedagogical ramp, and World-specific mechanic unlocks.

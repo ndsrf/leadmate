@@ -1,0 +1,24 @@
+# Codeowners for LeadMate
+# Agents may propose changes anywhere, but human review is required for core artifacts defining correctness:
+# rules, specs, verification scripts, workflows, and gates.
+
+# Agent rules & context
+/AGENTS.md @ndsrf
+/.agents/ @ndsrf
+/docs/ @ndsrf
+/openspec/specs/ @ndsrf
+
+# Pure simulation & physics engine
+/src/sim/ @ndsrf
+
+# Verification harness, test automation & scripts
+/scripts/ @ndsrf
+/test/ @ndsrf
+*.test.ts @ndsrf
+*.test.tsx @ndsrf
+
+# Gates & workflows
+/package.json @ndsrf
+/package-lock.json @ndsrf
+/tsconfig.json @ndsrf
+/.github/ @ndsrf

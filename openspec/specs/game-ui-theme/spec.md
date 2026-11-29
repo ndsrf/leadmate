@@ -1,4 +1,7 @@
 # game-ui-theme Specification
+- **Feature Map Section:** `game-ui-theme`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 Gives the shell screens and the Stage HUD one shared visual identity and a small set of game-style components, so every screen reads as part of the same game and stays usable and legible.

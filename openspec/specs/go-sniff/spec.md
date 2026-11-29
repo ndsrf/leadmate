@@ -1,4 +1,7 @@
 # go-sniff Specification
+- **Feature Map Section:** `go-sniff`
+- **Personas:** @persona:puppy-raiser
+
 
 ## Purpose
 Provides a functional decompression reward ("Go Sniff") from World 2 onward that lets the Handler relieve the Dog's accumulated Arousal after navigating high-tension encounters.

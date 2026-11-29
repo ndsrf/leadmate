@@ -1,4 +1,7 @@
 # remote-media-content Specification
+- **Feature Map Section:** `remote-media-content`
+- **Personas:** @persona:experienced-trainer
+
 
 ## Purpose
 Enables nodes to reference external hosted media such as images, instructional videos, and web-hosted tutorials, providing an in-app slide-over browser and resilient canine-themed placeholders when offline, missing, or pending.

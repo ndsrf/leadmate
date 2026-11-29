@@ -1,4 +1,7 @@
 # settings-screen Specification
+- **Feature Map Section:** `settings-screen`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 

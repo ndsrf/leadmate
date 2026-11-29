@@ -1,4 +1,7 @@
 # home-behaviour-training Specification
+- **Feature Map Section:** `home-behaviour-training`
+- **Personas:** @persona:reactive-dog-handler
+
 
 ## Purpose
 Defines the training content for the five Home Behaviours (biting the owner, biting other people, barking at home, destroying things, eating non-food things): their Lessons, exercises and Missions, where they sit on the World Map, and the safety notes that lead the biting and eating content.

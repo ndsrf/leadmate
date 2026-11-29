@@ -1,4 +1,7 @@
 # puppy-track Specification
+- **Feature Map Section:** `puppy-track`
+- **Personas:** @persona:puppy-raiser
+
 
 ## Purpose
 Provides puppy-specific learning modules addressing the critical developmental window under six months of age, focusing on bite inhibition, graduated domestic sound habituation, and calm veterinary handling.

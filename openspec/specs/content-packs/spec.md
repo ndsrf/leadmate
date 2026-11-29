@@ -1,4 +1,7 @@
 # content-packs Specification
+- **Feature Map Section:** `content-packs`
+- **Personas:** @persona:experienced-trainer
+
 
 ## Purpose
 Defines the Content Pack, a plain-file description of the app's Worlds, Lessons, Nodes, Missions, text in every language and media, organised in beta and stable channels, that authors and AI agents can create, reorder, validate, promote and publish without touching application code.

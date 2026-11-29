@@ -1,4 +1,7 @@
 # localization Specification
+- **Feature Map Section:** `localization`
+- **Personas:** @persona:experienced-trainer
+
 
 ## Purpose
 Ensures all user-visible text can be provided in any language by adding a text catalog, so new languages cost little effort later.

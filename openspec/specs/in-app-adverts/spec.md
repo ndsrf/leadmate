@@ -1,4 +1,7 @@
 # in-app-adverts Specification
+- **Feature Map Section:** `in-app-adverts`
+- **Personas:** @persona:experienced-trainer
+
 
 ## Purpose
 Enables non-intrusive mobile advertisement delivery for users on the free tier to generate revenue, while strictly protecting training focus and respecting user privacy.

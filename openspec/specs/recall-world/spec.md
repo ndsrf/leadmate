@@ -1,4 +1,7 @@
 # recall-world Specification
+- **Feature Map Section:** `recall-world`
+- **Personas:** @persona:experienced-trainer
+
 
 ## Purpose
 Defines World 6, "The Park and Recall": its Stretches on sniffing walks ("Let them sniff", "Unpredictable walks", "Sniffing on your terms"), which build the Dog's choice to stay with the Handler while the park competes for its nose, before recall; how their Stages are scored by Stage Meters and replayed in the Debrief; and the World 3 hint that points to the World.

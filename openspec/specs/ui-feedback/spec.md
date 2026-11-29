@@ -1,4 +1,7 @@
 # ui-feedback Specification
+- **Feature Map Section:** `ui-feedback`
+- **Personas:** @persona:reactive-dog-handler
+
 
 ## Purpose
 Makes every interaction answer back with motion, touch and sound, so the app feels alive, while keeping it quiet, comfortable and accessible when the user wants that.

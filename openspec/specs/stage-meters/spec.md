@@ -1,4 +1,7 @@
 # stage-meters Specification
+- **Feature Map Section:** `stage-meters`
+- **Personas:** @persona:reactive-dog-handler
+
 
 ## Purpose
 Lets a scenario declare Stage Meters that fill with Meter Points from handled actions during a Stage, shows the Meter Points flying into them, and computes that Stage's handling score from them, so the Stars at the end match what the user saw while playing.

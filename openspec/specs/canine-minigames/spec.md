@@ -1,4 +1,7 @@
 # canine-minigames Specification
+- **Feature Map Section:** `canine-minigames`
+- **Personas:** @persona:reactive-dog-handler
+
 
 ## Purpose
 Provides rich, canine-centric graphical interfaces and behavioral posture representations for static minigames, connecting user timing directly to visible dog body language and environmental context.

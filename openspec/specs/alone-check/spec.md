@@ -1,4 +1,7 @@
 # alone-check Specification
+- **Feature Map Section:** `alone-check`
+- **Personas:** @persona:first-time-owner
+
 
 ## Purpose
 

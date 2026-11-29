@@ -1,4 +1,7 @@
 # dog-learning-model Specification
+- **Feature Map Section:** `dog-learning-model`
+- **Personas:** @persona:reactive-dog-handler
+
 
 ## Purpose
 Defines how the Dog's Arousal works during a Stage and how its Learning Attributes persist and evolve from the user's handling, without punishing absence.
