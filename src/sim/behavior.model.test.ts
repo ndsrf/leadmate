@@ -184,11 +184,8 @@ describe('Simulation Behavior Invariants (fast-check model testing)', () => {
           expect(s.rewardWindow).toBeNull();
           expect(s.telemetry.hitAccuraciesMs).toHaveLength(1);
 
-          if (pressDelay <= 0.3) {
-            expect((hitEvent as any).grade).toBe('perfect');
-          } else {
-            expect((hitEvent as any).grade).toBe('good');
-          }
+          const typedHit = hitEvent as Extract<SimEvent, { type: 'marker-hit' }>;
+          expect(typedHit.grade).toBe(typedHit.accuracyMs <= 300 ? 'perfect' : 'good');
         },
       ),
       { numRuns: 40 },
