@@ -14,10 +14,9 @@ Why does the Dog destroy things?
 - why: Chewing is a canine need: the Dog does not destroy out of malice or spite.
 
 ### tq2
-You see the Dog chewing a shoe. What do you do?
-- [x] Trade the shoe for an approved chew
-- [ ] Scold it so it lets go
-- [ ] Wait for it to get tired
+The Dog is chewing a shoe. What do you do?
+- [ ] You offer a chew and take the shoe away
+- [ ] You stay in your seat while it chews the shoe
 - why: Trading calmly for an approved chew teaches what it can chew; scolding does not.
 
 ### tq3

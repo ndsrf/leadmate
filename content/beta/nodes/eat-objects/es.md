@@ -15,9 +15,8 @@ Recuerda: si se lo ha tragado, al veterinario. Si no, guarda lo que suele coger,
 
 ### tq2
 Corre con un calcetín. ¿Qué haces?
-- [x] No lo persigo y le ofrezco una golosina
-- [ ] Corro tras él para quitárselo
-- [ ] Le grito que lo suelte ya
+- [ ] Te agachas y le ofreces una golosina
+- [ ] Corres detrás para quitarle el calcetín
 - why: Perseguirlo se convierte en un juego; una golosina mejor le hace soltarlo.
 
 ### tq3

@@ -14,10 +14,9 @@ Remember: if it is only protesting, wait; if there is panic or the time limit is
 - why: If it is only protesting, opening teaches that whining opens the door; wait, with a time limit.
 
 ### tq2
-{name} drools, scratches at the door, and refuses treats. What do you do?
-- [x] Open the door and step back to an easier step
-- [ ] Wait for it to tire out
-- [ ] Close the door tighter
+{name} drools and scratches at the door. What do you do?
+- [ ] You open the door
+- [ ] You wait outside with the door closed
 - why: That is panic, not frustration: open immediately, stop training if it repeats, and consult a professional.
 
 ### tq3

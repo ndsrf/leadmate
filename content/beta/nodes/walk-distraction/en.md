@@ -17,10 +17,9 @@ You only say something to your Dog when it pulls. What happens?
 - why: What the Dog does right before a reward is what it learns; if you only react to pulling, good moments pass without reinforcement.
 
 ### tq2
-You spot a skateboard approaching in the distance. What do you do?
-- [x] Step aside before the leash goes Taut
-- [ ] Keep going the same way and use Poste if it lunges
-- [ ] Speed up to pass it as fast as possible
+A skateboard is coming. What do you do?
+- [ ] You move aside with {name} while the skateboard is still far
+- [ ] You walk straight on with {name}, into the way of the skateboard
 - why: Looking far ahead lets you see it before your Dog does: step aside or slow down before the leash goes Taut. When in doubt, more distance.
 
 ### tq3

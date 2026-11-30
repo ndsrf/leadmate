@@ -7,10 +7,9 @@ Remember: a change is fresh when you have not just made it. Watch the Dog portra
 
 ## checkpoint
 ### tq1
-You have turned left three times in a row and {name} stopped looking up. What helps?
-- [x] Try something different: a stop, a slow-down or a turn the other way
-- [ ] Turn left again, faster
-- [ ] Say {name}'s name louder at each turn
+Which route keeps {name} paying attention?
+- [ ] One with a stop and turns to both sides
+- [ ] One that takes the same left turn again and again
 - why: Repeating one move makes it predictable. A different change is new again, so {name} has a reason to look.
 
 ### tq2

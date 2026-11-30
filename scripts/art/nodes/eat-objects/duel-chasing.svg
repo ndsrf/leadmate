@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, chasing: the Person runs after the Dog that has the sock. No badges, no words -->
+  <use href="#backdrop-indoor"/>
+  <use href="#door" transform="translate(560 296) scale(1.2 1.2)"/>
+  <use href="#person-chase" transform="translate(200 322) scale(1.3 1.3)"/>
+  <use href="#dog-run" transform="translate(396 322) scale(1.3 1.3)"/>
+  <use href="#sock" transform="translate(488 262) scale(1.5 1.5)"/>
+</svg>

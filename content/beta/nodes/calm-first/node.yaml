@@ -4,6 +4,14 @@ prerequisites:
   - home-rest
 simulation:
   minigame: calm-first
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-still.png
+      - duel-treat.png
+    correct: 0
+  - {}
 exercises:
   - metric: timing
     key: node.calmfirst.exercise1

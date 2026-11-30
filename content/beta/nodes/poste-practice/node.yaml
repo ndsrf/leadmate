@@ -6,6 +6,14 @@ introduces:
   - harsh-stop
 simulation:
   minigame: poste-hold
+checkpoint:
+  - kind: duel
+    images:
+      - duel-planted.png
+      - duel-stepping.png
+    correct: 0
+  - {}
+  - {}
 exercises:
   - metric: poste
     key: node.poste.exercisePoste

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, whining: the Person gives a treat while the Dog stands on the mat whining. No badges, no words -->
+  <use href="#backdrop-indoor"/>
+  <use href="#door" transform="translate(104 296) scale(1.3 1.3)"/>
+  <use href="#doorbell" transform="translate(208 150) scale(1.5 1.5)"/>
+  <use href="#mat" transform="translate(420 324) scale(1.5 1.5)"/>
+  <use href="#person-crouch" transform="translate(236 322) scale(1.3 1.3)"/>
+  <use href="#dog-whine" transform="translate(420 316) scale(-1.3 1.3)"/>
+  <use href="#sound" transform="translate(318 186) rotate(-150) scale(1.1)"/>
+</svg>

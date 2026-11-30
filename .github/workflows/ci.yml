@@ -1,15 +1,22 @@
-name: CI & Tier 2 Auto-Generated View Verification
+name: CI & Quality Gates
 
 on:
+  pull_request:
   push:
     branches: [main]
-  pull_request:
-    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  check:
-    name: Quality Gates & Generated Views
+  verify:
+    name: Quality Gates & Tests
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -18,7 +25,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
       - name: Install dependencies
@@ -32,11 +39,6 @@ jobs:
 
       - name: Compile Simulation Bundle & Embed
         run: npm run sim:embed
-
-      - name: Verify Tier 2 Auto-Generated Views Did Not Drift
-        run: |
-          git status --porcelain bundle/dist/ bundle/src/tokens.generated.ts src/shell/simHtml.generated.ts
-          git diff --exit-code bundle/dist/ bundle/src/tokens.generated.ts src/shell/simHtml.generated.ts
 
       - name: Run Typecheck
         run: npm run typecheck

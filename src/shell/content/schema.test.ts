@@ -382,19 +382,20 @@ describe('node.yaml checkpoint question kinds', () => {
     expect(isDuelQuestionYaml({})).toBe(false);
   });
 
-  it('every shipped node.yaml still validates, and holds a duel only in the Image Duel Nodes of World 6 and World 7', () => {
-    for (const channel of ['stable', 'beta']) {
-      const dir = join(__dirname, '../../../content', channel, 'nodes');
-      const withDuel: string[] = [];
-      for (const id of readdirSync(dir)) {
-        const cfg = parseYaml<Record<string, unknown>>(readFileSync(join(dir, id, 'node.yaml'), 'utf8'));
-        expect(validateNodeYaml(cfg).errors).toEqual([]);
-        const checkpoint = Array.isArray(cfg.checkpoint) ? cfg.checkpoint : [];
-        if (checkpoint.some(isDuelQuestionYaml)) withDuel.push(id);
-      }
-      // World 6 Stretch 1 and the three World 7 Terrace Nodes end in an Image Duel, in both channels.
-      expect({ channel, withDuel: [...withDuel].sort() }).toEqual({ channel, withDuel: ['cafe-arrive', 'cafe-passing-dog', 'cafe-settle', 'park-unpredictable'] });
-    }
+  /** Every Node folder of a shipped channel with its parsed node.yaml. */
+  const shippedNodes = (channel: 'stable' | 'beta') => {
+    const dir = join(__dirname, '../../../content', channel, 'nodes');
+    return readdirSync(dir).map((id) => ({ id, cfg: parseYaml<Record<string, unknown>>(readFileSync(join(dir, id, 'node.yaml'), 'utf8')) }));
+  };
+
+  it.each(['stable', 'beta'] as const)('every shipped %s node.yaml still validates', (channel) => {
+    for (const { cfg } of shippedNodes(channel)) expect(validateNodeYaml(cfg).errors).toEqual([]);
+  });
+
+  // Beta holds one duel per Node (imageDuelCoverage.test.ts); stable, those of World 6 Stretch 1 and World 7.
+  it('stable holds a duel only in the Image Duel Nodes of World 6 and World 7', () => {
+    const withDuel = shippedNodes('stable').filter(({ cfg }) => Array.isArray(cfg.checkpoint) && cfg.checkpoint.some(isDuelQuestionYaml));
+    expect(withDuel.map((n) => n.id).sort()).toEqual(['cafe-arrive', 'cafe-passing-dog', 'cafe-settle', 'park-unpredictable']);
   });
 
   it('accepts an Image Duel with two images and one correct index', () => {

@@ -114,7 +114,7 @@ The system SHALL ship Primer and exercise content from the localization catalog 
 - **THEN** its Primer, Checkpoint and exercises come from that language's catalog
 
 ### Requirement: Multi-question Checkpoint
-The system SHALL ask three questions in the Checkpoint of every trail Node, each with exactly one right answer among three options, all testing the theory Lesson placed before that Node. The introductory Node of the onboarding funnel MAY ask a single question. Questions are shown one at a time with a "1 de 3" progress indicator.
+The system SHALL ask three questions in the Checkpoint of every trail Node, each with exactly one right answer, all testing the theory Lesson placed before that Node. A question is either a text question with three options or an image duel with two pictures. The introductory Node of the onboarding funnel MAY ask a single question. Questions are shown one at a time with a "1 de 3" progress indicator.
 
 #### Scenario: Three questions
 - **WHEN** the user reaches the Checkpoint of a trail Node

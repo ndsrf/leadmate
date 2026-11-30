@@ -24,6 +24,14 @@ simulation:
         distractor: { kind: skateboard, speed: 4, activateAfterMeters: 4, startOffset: 12, triggerRadius: 14 }
         markBudget: 3
         endCondition: { kind: time-limit, seconds: 18 }
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-aside.png
+      - duel-straight.png
+    correct: 0
+  - {}
 exercises:
   - metric: tension
     key: node.walk.exerciseTension

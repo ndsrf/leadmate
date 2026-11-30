@@ -262,7 +262,7 @@ The timed quiz between the Theory Primer and the Interactive Simulation, timed a
 _Avoid_: Quiz, test
 
 **Image Duel**:
-A Checkpoint question that shows two pictures stacked top and bottom, where the user taps the better handling. The order is shuffled, and the right and wrong marks appear only after the answer.
+A Checkpoint question that shows two pictures stacked top and bottom, where the user taps the better handling. What is judged is always the Handler's choice, including when to act, so the two pictures may differ only in what the Dog is doing at that moment. The order is shuffled, and the right and wrong marks appear only after the answer. The poorer picture is an ordinary mistake, never yanking, shouting, scolding or physical force. Every Node's Checkpoint holds exactly one, except the introductory Node's.
 _Avoid_: Picture quiz, A/B question
 
 **Pause Menu**:

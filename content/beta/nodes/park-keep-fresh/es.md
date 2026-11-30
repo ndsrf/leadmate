@@ -7,10 +7,9 @@ Recuerda: un cambio es fresco si no lo acabas de hacer. Atiende al retrato del p
 
 ## checkpoint
 ### tq1
-Has girado a la izquierda tres veces seguidas y {name} ha dejado de mirarte. ¿Qué ayuda?
-- [x] Probar algo distinto: una parada, frenar o girar al otro lado
-- [ ] Girar otra vez a la izquierda, más rápido
-- [ ] Decir el nombre de {name} más alto en cada giro
+¿Qué recorrido mantiene la atención de {name}?
+- [ ] Uno con una parada y giros a un lado y a otro
+- [ ] Uno que repite una y otra vez el giro a la izquierda
 - why: Repetir un movimiento lo hace previsible. Un cambio distinto vuelve a ser nuevo, así que {name} tiene motivos para mirarte.
 
 ### tq2

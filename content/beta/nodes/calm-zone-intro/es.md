@@ -14,10 +14,9 @@ Recuerda: busca escudos y distancia antes de que se quede mirando. Si no puede c
 - why: El umbral es el punto, a cierta distancia de lo que le inquieta, a partir del cual deja de poder pensar y solo reacciona.
 
 ### tq2
-Ves un perro y no hay escudo cerca. ¿Qué haces?
-- [x] Camino por su lado para taparle la vista
-- [ ] Me paro para que se acostumbre a mirarlo
-- [ ] Sigo recto y rápido para pasar cuanto antes
+Sin escudo cerca, ¿cómo pasas a otro perro?
+- [ ] Caminas entre {name} y el otro perro
+- [ ] {name} camina por el lado del otro perro
 - why: Si no hay escudo, ponte tú: camina por el lado de lo que le inquieta y tu cuerpo le tapa la vista.
 
 ### tq3

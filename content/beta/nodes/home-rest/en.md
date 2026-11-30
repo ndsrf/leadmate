@@ -14,10 +14,9 @@ What does the Dog learn if you respond every time it demands attention?
 - why: Every response, even a "not now", rewards the demand, so the Dog demands more.
 
 ### tq2
-The Dog comes nudging you with its nose. What do you do?
-- [x] Do not look at it, speak to it, or touch it
-- [ ] Say "not now" in a firm voice
-- [ ] Stroke it briefly so it leaves
+{name} nudges you with its nose. What do you do?
+- [ ] You face away, with your hands in your lap
+- [ ] You turn to {name} and stroke its head
 - why: Looking at, speaking to, or touching the Dog is already a response: give none of that.
 
 ### tq3

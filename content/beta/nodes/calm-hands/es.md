@@ -18,9 +18,8 @@ Tu perro se emociona con una mano cerca. ¿Qué haces primero?
 
 ### tq2
 ¿Cuándo marcas?
-- [x] Cuando está en calma, justo antes de premiar
-- [ ] Cuando se lanza hacia la mano
-- [ ] Cuando ya tiene la mano en la boca
+- [ ] Cuando se sienta con calma junto a tu mano: marcas y premias
+- [ ] Cuando se lanza hacia tu mano: marcas y premias
 - why: El marcador dice "eso es lo que quiero": solo tiene sentido en el instante en que está en calma.
 
 ### tq3

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, opening: the Person opens the door to the drooling, scratching Dog. No badges, no words -->
+  <use href="#house-cut"/>
+  <use href="#door-side-open" transform="translate(360 322) scale(1.2 1.2)"/>
+  <use href="#person-hold" transform="translate(464 322) scale(-1.2 1.2)"/>
+  <use href="#scratches" transform="translate(366 246) scale(1.3 1.3)"/>
+  <use href="#dog-scratch" transform="translate(328 322) scale(1.35 1.35)"/>
+  <use href="#drool" transform="translate(344 184) scale(1.6 1.6)"/>
+</svg>

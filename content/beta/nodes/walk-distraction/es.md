@@ -17,10 +17,9 @@ Solo le dices algo cuando tira. ¿Qué pasa?
 - why: Lo que hace justo antes de un premio es lo que aprende; si solo reaccionas a los tirones, los ratos buenos pasan sin que nada los premie.
 
 ### tq2
-Ves llegar un monopatín al fondo. ¿Qué haces?
-- [x] Me aparto a un lado antes de que tense
-- [ ] Sigo igual y hago poste si se lanza
-- [ ] Acelero para pasarlo cuanto antes
+Viene un monopatín. ¿Qué haces?
+- [ ] Te apartas a un lado con {name} mientras el monopatín aún está lejos
+- [ ] Sigues recto con {name}, por donde viene el monopatín
 - why: Mirar lejos te deja verlo antes que él: apártate o frena antes de que la correa se tense. Si dudas, más distancia.
 
 ### tq3

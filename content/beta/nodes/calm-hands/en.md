@@ -18,9 +18,8 @@ Your Dog gets excited with a hand nearby. What do you do first?
 
 ### tq2
 When do you use the Marker?
-- [x] When calm, right before rewarding
-- [ ] When it lunges toward the hand
-- [ ] When the hand is already in its mouth
+- [ ] When your Dog sits calmly by your hand, you use the Marker and reward
+- [ ] When your Dog lunges at your hand, you use the Marker and reward
 - why: The Marker signals "that is what I want": it only belongs in the exact instant of calm.
 
 ### tq3

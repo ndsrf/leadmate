@@ -322,6 +322,14 @@ simulation:
       smoothing: 3
     endCondition:
       kind: reach-waypoint
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-sniffing.png
+      - duel-running.png
+    correct: 0
+  - {}
 exercises:
   - metric: tension
     key: node.park.exercise1

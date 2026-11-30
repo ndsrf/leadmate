@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, from the hand: the Dog turns to the Person and takes a treat from the hand, the food left behind. No badges, no words -->
+  <use href="#backdrop"/>
+  <use href="#ground-street"/>
+  <use href="#lamp" transform="translate(74 290) scale(1 1)"/>
+  <use href="#tree" transform="translate(590 290) scale(0.9 0.9)"/>
+  <use href="#food" transform="translate(482 312) scale(2.4 2.4)"/>
+  <path d="M190 252C226 322 322 318 344 237" fill="none" stroke="#1E2A3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 252C226 322 322 318 344 237" fill="none" stroke="#6FAF73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="344" cy="237" r="3.5" fill="#1E2A3A"/>
+  <use href="#person-crouch" transform="translate(180 322) scale(1.3 1.3)"/>
+  <use href="#dog-walk-calm" transform="translate(362 322) scale(-1.3 1.3)"/>
+  <use href="#treat" transform="translate(251 241) scale(1.7 1.7)"/>
+</svg>

@@ -7,10 +7,9 @@ Recuerda: cuando la correa se tensa, te paras como un poste hasta que se afloja.
 
 ## checkpoint
 ### tq1
-¿Qué aprende tu perro si avanzas mientras tira?
-- [x] Que tirar le lleva adonde quiere
-- [ ] Que debe caminar a tu lado
-- [ ] Que tirar no sirve de nada
+La correa se tensa. ¿Qué haces?
+- [ ] Te paras con los pies quietos y la mano junto a la cintura
+- [ ] Das un paso detrás de {name} con el brazo estirado
 - why: Cada paso que das con la correa tensa le paga el tirón: tirar le acerca a lo que quiere.
 
 ### tq2

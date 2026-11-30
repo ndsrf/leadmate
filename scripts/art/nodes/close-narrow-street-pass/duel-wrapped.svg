@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, wrapped: the leash wound round the hand and held rigid to the Dog. No badges, no words -->
+  <use href="#street-front"/>
+  <use href="#person-hold" transform="translate(222 326) scale(1.5 1.5)"/>
+  <use href="#dog-stand" transform="translate(386 326) scale(1.5 1.5)"/>
+  <path d="M274 166L407 227" fill="none" stroke="#1E2A3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M274 166L407 227" fill="none" stroke="#6FAF73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="407" cy="227" r="3.5" fill="#1E2A3A"/>
+  <use href="#leash-coils" transform="translate(271 164) scale(1.8 1.8)"/>
+</svg>

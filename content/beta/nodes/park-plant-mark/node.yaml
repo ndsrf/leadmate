@@ -388,7 +388,11 @@ simulation:
     scentWalk: {}
 checkpoint:
   - {}
-  - {}
+  - kind: duel
+    images:
+      - duel-waiting.png
+      - duel-treat.png
+    correct: 0
   - {}
 exercises:
   - metric: tension

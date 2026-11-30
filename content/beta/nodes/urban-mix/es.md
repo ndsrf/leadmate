@@ -21,10 +21,9 @@ Ves pan en la acera y no lo ha visto aún. ¿Qué haces?
 - why: Lo que está quieto en el suelo pide «Déjalo», dicho una vez y antes de que llegue a ello.
 
 ### tq3
-Dices «Vamos» y no responde. ¿Qué haces?
-- [x] Gano distancia: cruzo o cambio de ruta
-- [ ] Repito «Vamos» más alto hasta que venga
-- [ ] Cambio a «Déjalo» por si le va mejor
+Viene un patinete y no responde a «Vamos». ¿Qué haces?
+- [ ] Te das la vuelta y te alejas, y {name} te sigue
+- [ ] Te quedas en el sitio mientras el patinete se acerca
 - why: Si no responde, no le pidas más: gana distancia, cruza de acera, cambia de ruta o vuelve a casa.
 
 ## exercises

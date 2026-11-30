@@ -356,6 +356,14 @@ simulation:
       smoothing: 3
     endCondition:
       kind: reach-waypoint
+checkpoint:
+  - {}
+  - {}
+  - kind: duel
+    images:
+      - duel-walking-away.png
+      - duel-waiting.png
+    correct: 0
 exercises:
   - metric: tension
     key: node.urban.exercise1

@@ -24,10 +24,9 @@ Se sube al sofá. ¿Qué haces?
 - why: Caminas con calma hacia él, sin tocarlo ni hablarle, hasta que baje; luego señalas su cama.
 
 ### tq3
-¿Cuándo lo saludas al llegar a casa?
-- [x] Cuando apoya las cuatro patas en el suelo
-- [ ] En cuanto salta, para que se calme
-- [ ] Cuando te pide brazos con las patas
+Llegas a casa. ¿Cuándo lo saludas?
+- [ ] Con las cuatro patas en el suelo, te agachas y lo acaricias
+- [ ] Mientras salta hacia ti, te agachas y lo acaricias
 - why: Lo saludas solo cuando está en calma: si salta, esperas sin hablarle; con las cuatro patas en el suelo, despacio.
 
 ## exercises

@@ -14,10 +14,9 @@ Recuerda: en casa se descansa. Si pide atención, no lo miras, no le hablas y no
 - why: Cada respuesta, aunque sea un «ahora no», le paga la petición, y pide más.
 
 ### tq2
-Viene a darte con el hocico. ¿Qué haces?
-- [x] No lo miro, no le hablo y no lo toco
-- [ ] Le digo «ahora no» con voz firme
-- [ ] Le acaricio un poco para que se vaya
+{name} te da con el hocico. ¿Qué haces?
+- [ ] Miras hacia otro lado, con las manos en el regazo
+- [ ] Te giras hacia {name} y le acaricias la cabeza
 - why: Mirarle, hablarle o tocarlo ya es responder: no le des nada de eso.
 
 ### tq3

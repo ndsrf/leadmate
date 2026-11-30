@@ -21,10 +21,9 @@ Suena el timbre y mira fijo la puerta. ¿Qué haces?
 - why: En cuanto suene, o en cuanto mire fijo la puerta o ladre, dile «a la alfombra» una vez, antes de que se dispare.
 
 ### tq3
-Está en la alfombra, de pie y gimiendo. ¿Qué haces?
-- [x] Espero sin hablarle a que se tumbe
-- [ ] Le doy la golosina por haber llegado
-- [ ] Le repito «a la alfombra» más fuerte
+¿Cuándo le das la golosina en la alfombra?
+- [ ] Cuando se tumba en la alfombra con el cuerpo relajado
+- [ ] Cuando gime de pie en la alfombra, junto a la puerta
 - why: Si le das la golosina mientras sigue inquieto, le pagas la excitación; el «bien» llega cuando se tumba y suelta el cuerpo.
 
 ## exercises

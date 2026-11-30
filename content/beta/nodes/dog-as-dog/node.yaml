@@ -3,6 +3,14 @@ mode: minigame
 prerequisites: []
 simulation:
   minigame: dog-as-dog
+checkpoint:
+  - {}
+  - {}
+  - kind: duel
+    images:
+      - duel-four-paws.png
+      - duel-jumping.png
+    correct: 0
 exercises:
   - metric: timing
     key: node.dogasdog.exercise1

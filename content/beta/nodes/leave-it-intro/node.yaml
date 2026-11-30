@@ -237,6 +237,14 @@ simulation:
       smoothing: 3
     endCondition:
       kind: reach-waypoint
+checkpoint:
+  - {}
+  - {}
+  - kind: duel
+    images:
+      - duel-from-hand.png
+      - duel-from-ground.png
+    correct: 0
 exercises:
   - metric: attention
     key: node.leaveit.exercise1

@@ -24,10 +24,9 @@ En el juego, pulsa Déjalo, la mano abierta, en cuanto mire la comida.
 - why: Dilo una sola vez, en cuanto vea la comida y antes de que llegue: repetirlo tarde no le ayuda a acertar.
 
 ### tq3
-Dices «Déjalo» y se gira hacia ti. ¿Qué haces?
-- [x] Le doy una golosina de mi mano
-- [ ] Le dejo coger la comida del suelo
-- [ ] Le repito «Déjalo» para reforzarlo
+Dices «Déjalo» y se gira. ¿Cómo lo premias?
+- [ ] Le das una golosina de tu mano y la comida se queda atrás
+- [ ] Dejas que se coma la comida del suelo
 - why: Girarse hacia ti trae «bien» y una golosina de tu mano; el premio nunca sale del suelo.
 
 ## exercises

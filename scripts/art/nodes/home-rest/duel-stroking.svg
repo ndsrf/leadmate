@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, stroking: the seated Person turns to the Dog and strokes its head. No badges, no words -->
+  <use href="#backdrop-indoor"/>
+  <use href="#window" transform="translate(520 196)"/>
+  <use href="#pouf" transform="translate(222 322) scale(1.3)"/>
+  <use href="#person-sit-pet" transform="translate(222 322) scale(1.3)"/>
+  <use href="#dog-glance" transform="translate(352 322) scale(-1.3 1.3)"/>
+  <!-- the stroking arm again, over the Dog -->
+  <use href="#person-sit-pet-arm" transform="translate(222 322) scale(1.3 1.3)"/>
+</svg>

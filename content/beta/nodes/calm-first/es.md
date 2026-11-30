@@ -14,10 +14,9 @@ Recuerda: primero, calma. Mientras ladra o corre, no le pides nada; cuando se si
 - why: Un perro muy excitado solo atiende a lo que lo ha disparado: en ese estado, tus palabras son ruido.
 
 ### tq2
-Ladra sin parar a la visita. ¿Qué haces?
-- [x] Espero sin moverme ni hablar
-- [ ] Le repito «calla» más fuerte
-- [ ] Le doy una golosina para que pare
+Ladra a la visita. ¿Qué haces?
+- [ ] Esperas de pie, en silencio y con los brazos abajo
+- [ ] Le ofreces una golosina mientras ladra
 - why: No añadas energía: ni órdenes, ni gritos, ni golosinas. Espera sin moverte a que se calme.
 
 ### tq3

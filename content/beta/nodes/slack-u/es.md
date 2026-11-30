@@ -22,9 +22,8 @@ La U se acorta y queda en J. ¿Qué haces?
 
 ### tq3
 ¿Dónde llevas la mano de la correa?
-- [x] Quieta, junto a tu cintura
-- [ ] Estirada hacia delante, siguiéndole
-- [ ] En alto, a la altura del pecho
+- [ ] Quieta junto a la cintura, con la correa en forma de U
+- [ ] Estirada hacia {name}, con la correa en forma de U
 - why: Si estiras el brazo, la U se mantiene pero tu mano le sigue y aprende a ir delante: la U viene de que esté cerca.
 
 ## exercises

@@ -83,6 +83,14 @@ simulation:
     markBudget: 5
     checkInWindow: 1
     configVersion: close-exercise-v1
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-gathered.png
+      - duel-wrapped.png
+    correct: 0
+  - {}
 exercises:
   - metric: tension
     key: node.closepass.exercise1

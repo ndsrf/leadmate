@@ -21,10 +21,9 @@ You see bread on the sidewalk and the Dog has not seen it yet. What do you do?
 - why: Stationary items on the ground call for "Leave It", said once and before the Dog reaches them.
 
 ### tq3
-You say "Let's Go" and the Dog does not respond. What do you do?
-- [x] Increase distance: cross the street or change routes
-- [ ] Repeat "Let's Go" louder until it comes
-- [ ] Switch to "Leave It" in case that works better
+A scooter comes and {name} ignores "Let's Go". What do you do?
+- [ ] You turn and walk away, and {name} follows
+- [ ] You stay where you are as the scooter comes closer
 - why: If the Dog does not respond, do not demand more: gain distance, cross the sidewalk, change routes, or head home.
 
 ## exercises

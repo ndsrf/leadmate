@@ -6,6 +6,14 @@ simulation:
   minigame: barkdoku
   scenario:
     theme: urban_street
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-person-between.png
+      - duel-dog-outside.png
+    correct: 0
+  - {}
 exercises:
   - metric: tension
     key: node.barkdoku.exercise1

@@ -14,10 +14,9 @@ Recuerda: espera a que {name} te mire, márcalo, di «Olfatea» y deja que lea e
 - why: La mirada es un check-in. Marcarla y dar «Olfatea» convierte el olor en el premio.
 
 ### tq2
-Mientras {name} olfatea, ¿cómo debe estar la correa?
-- [x] Floja, colgando en U
-- [ ] Tensa, para que no se aleje
-- [ ] Enrollada en tu mano
+Mientras {name} olfatea, ¿cómo va la correa?
+- [ ] Floja, colgando en forma de U
+- [ ] Tensa, recta desde tu mano hasta {name}
 - why: Una correa floja deja que {name} lea el olor con calma y hace agradable el paseo a los dos.
 
 ### tq3

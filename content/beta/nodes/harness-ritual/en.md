@@ -24,10 +24,9 @@ The Dog stops jumping and starts sniffing around. What do you do?
 - why: If distracted, say its name once in a soft voice so it looks back at you; the harness arrives when it is still and attentive.
 
 ### tq3
-You bring the harness close and the Dog jumps again. What do you do?
-- [x] Bring it back to my chest and wait motionlessly
-- [ ] Put it on quickly since it is close
-- [ ] Repeat "stay" until it stops
+You bring the harness close and {name} jumps. What do you do?
+- [ ] You hold the harness against your chest and wait
+- [ ] You lower the harness to {name} mid-jump
 - why: If it jumps, the harness returns to your chest and you wait without moving: while jumping, nothing happens.
 
 ## exercises

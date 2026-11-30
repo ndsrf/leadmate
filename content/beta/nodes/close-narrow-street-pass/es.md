@@ -14,10 +14,9 @@ Recuerda: en aceras estrechas, recoge la correa con calma y colócate entre tu p
 - why: La postura de escudo bloquea la mirada fija y le da espacio y calma a tu perro antes de que se dispare la reactividad.
 
 ### tq2
-¿Cómo debemos acortar la longitud de la correa en una acera estrecha?
-- [x] Recogiéndola con suavidad y manteniendo una curva relajada
-- [ ] Dando un tirón seco hacia atrás
-- [ ] Enrollándola en la mano hasta dejarla completamente rígida
+¿Cómo acortas la correa en una acera estrecha?
+- [ ] La recoges con suavidad, en una curva floja, con {name} cerca
+- [ ] La enrollas en la mano y la llevas rígida, con {name} cerca
 - why: Recoger con suavidad mantiene la correa funcional sin transmitir tensión rígida que alerte al perro.
 
 ### tq3

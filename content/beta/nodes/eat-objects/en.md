@@ -14,10 +14,9 @@ What do you do if the Dog swallowed something?
 - why: A swallowed object can be an emergency: call your veterinarian right away.
 
 ### tq2
-The Dog runs with a sock. What do you do?
-- [x] Do not chase and offer a treat instead
-- [ ] Run after it to take it away
-- [ ] Yell to drop it now
+The Dog runs off with a sock. What do you do?
+- [ ] You crouch and offer it a treat
+- [ ] You run after it to get the sock back
 - why: Chasing turns it into a game; offering a higher-value treat makes it drop the item.
 
 ### tq3

@@ -14,10 +14,9 @@ Why does the Dog get overwhelmed if it can handle each thing on its own?
 - why: Each Distractor raises its Arousal and takes minutes to come down; if another arrives before that, it stacks until the cup overflows.
 
 ### tq2
-A bicycle just passed and the Dog handled it well. What now?
-- [x] A sniffing pause, away from the path
-- [ ] Keep walking, since it went well
-- [ ] A short run to blow off steam
+The Dog did well as a bike passed. What now?
+- [ ] A pause to sniff on the grass, away from the path
+- [ ] A run and a game along the path
 - why: After each Distractor, a sniffing pause lowers Arousal before the next one arrives.
 
 ### tq3

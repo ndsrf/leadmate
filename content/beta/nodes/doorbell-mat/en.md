@@ -21,10 +21,9 @@ The doorbell rings and the Dog stares fixedly at the door. What do you do?
 - why: As soon as it rings, or as soon as the Dog fixates on the door or barks, give the Cue "go to mat" once, before Arousal spikes.
 
 ### tq3
-The Dog is on the mat, standing and whining. What do you do?
-- [x] Wait without speaking for it to lie down
-- [ ] Give a treat for having reached the mat
-- [ ] Repeat "go to mat" louder
+When do you give the treat on the mat?
+- [ ] When {name} lies on the mat with a relaxed body
+- [ ] When {name} stands on the mat by the door, whining
 - why: If you give a treat while the Dog is still restless, you reward the excitement; the spoken Marker word "good" comes when it lies down and releases its body.
 
 ## exercises

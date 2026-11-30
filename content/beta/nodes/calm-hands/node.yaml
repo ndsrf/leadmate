@@ -40,6 +40,14 @@ simulation:
     markBudget: 5
     configVersion: hand-drill-v1
     reward: treat
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-calm.png
+      - duel-lunging.png
+    correct: 0
+  - {}
 exercises:
   - metric: tension
     key: node.calmhands.exercise1

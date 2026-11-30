@@ -14,10 +14,9 @@ Recuerda: cuando {name} se planta en un olor fuerte o se para a dejar su marca, 
 - why: Un plante es {name} leyendo algo importante. Esperar le deja terminar y enseña que no hace falta tirar.
 
 ### tq2
-{name} levanta la pata en una farola. ¿Es el Marcador?
-- [x] No, es {name} dejando su marca; espérale
-- [ ] Sí, así que lo marcas con «bien»
-- [ ] Sí, así que das «Olfatea» al momento
+{name} levanta la pata en una farola. ¿Marcas y premias?
+- [ ] No marcas ni premias: esperas a que termine
+- [ ] Le ofreces una golosina mientras deja su marca
 - why: El Marcador es tu «bien» y su botón. Un perro que deja su marca solo termina su mensaje, así que esperas.
 
 ### tq3

@@ -17,10 +17,9 @@ Why does a long leash require anticipating ahead?
 - why: Three meters is a runway: the Dog hits the end at full speed and the sudden halt jolts you both without teaching anything useful.
 
 ### tq2
-You see a runner in the distance. What do you do first?
-- [x] Gather the leash before the Dog accelerates
-- [ ] Wait to see if {name} notices or not
-- [ ] Give all the leash so it does not pull
+You see a runner in the distance. What do you do?
+- [ ] You gather the leash in folds, with {name} close to you
+- [ ] You leave the whole leash out, and {name} heads for the runner
 - why: As soon as you see something fast, gather the leash fold by fold before the Dog bolts: with less leash, it builds up less speed.
 
 ### tq3

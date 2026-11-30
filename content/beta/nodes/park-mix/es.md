@@ -14,10 +14,9 @@ Recuerda: cada estímulo llena el vaso. Distancia y pausas de olfato entre uno y
 - why: Cada estímulo sube su excitación y tarda minutos en bajar; si llega otro antes, se suma hasta que el vaso rebosa.
 
 ### tq2
-Acaba de pasar una bici y lo ha hecho bien. ¿Y ahora?
-- [x] Una pausa de olfato, lejos del camino
-- [ ] Seguir andando, ya que ha salido bien
-- [ ] Una carrerita para que se desfogue
+Ha pasado bien una bici. ¿Y ahora?
+- [ ] Una pausa para olfatear en el césped, lejos del camino
+- [ ] Una carrera para jugar a lo largo del camino
 - why: Después de cada estímulo, una pausa de olfato baja la excitación antes de que llegue el siguiente.
 
 ### tq3

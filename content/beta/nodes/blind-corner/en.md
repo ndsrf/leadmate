@@ -21,10 +21,9 @@ When do you start slowing down before a blind corner?
 - why: At the corner itself it is already too late: slowing down three or four steps before gives the Dog time to reach your side.
 
 ### tq3
-How do you turn a blind corner with your Dog?
-- [x] Along the wide arc, with the Dog by your side
-- [ ] Hugging the wall, with the Dog by your side
-- [ ] Along the wide arc, with the Dog in front
+How do you turn the blind corner?
+- [ ] Along the wide side of the sidewalk, with {name} beside you
+- [ ] Close to the wall, with {name} ahead of you
 - why: Taking the wide arc with the Dog at your side lets you see the other street before it does, keeping whatever comes a few meters away.
 
 ## exercises
