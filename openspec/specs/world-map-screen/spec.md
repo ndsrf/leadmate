@@ -1,7 +1,4 @@
 # world-map-screen Specification
-- **Feature Map Section:** `world-map-screen`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Presents progression as a World Map the user travels along, so the next lesson is obvious, the path ahead is visible and each completed Node feels like progress.

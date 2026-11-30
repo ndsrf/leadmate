@@ -1,7 +1,4 @@
 # dog-concerns-plan Specification
-- **Feature Map Section:** `dog-concerns-plan`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 TBD - created by archiving change personalize-onboarding-plan. Update Purpose after archive.

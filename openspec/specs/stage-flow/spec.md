@@ -1,7 +1,4 @@
 # stage-flow Specification
-- **Feature Map Section:** `stage-flow`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Defines how a Stage starts, ends and is controlled, and how its results are shown.

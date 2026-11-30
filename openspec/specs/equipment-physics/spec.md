@@ -1,7 +1,4 @@
 # equipment-physics Specification
-- **Feature Map Section:** `equipment-physics`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Defines how the Dog's Equipment changes the simulation through benefits and costs, so users learn that equipment is a trade-off to choose for their goal, not a right answer.

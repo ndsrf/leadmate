@@ -1,7 +1,4 @@
 # stage-action-feedback Specification
-- **Feature Map Section:** `stage-action-feedback`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Tells the user immediately, during a walking Stage, what they just did right or wrong with a Feedback Message (a short text, a game-style effect, a sound and a haptic), so they learn handling the way the app teaches them to reward a Dog: at the moment it happens.

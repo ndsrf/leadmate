@@ -1,7 +1,4 @@
 # account-sync Specification
-- **Feature Map Section:** `account-sync`
-- **Personas:** @persona:experienced-trainer
-
 
 ## Purpose
 Defines accounts and the local-first replication of the user's profile data to Supabase. Local storage stays the source of truth ([ADR 0006](../../../docs/adr/0006-local-first-sync.md)).

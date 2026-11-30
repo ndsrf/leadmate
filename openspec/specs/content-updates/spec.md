@@ -1,7 +1,4 @@
 # content-updates Specification
-- **Feature Map Section:** `content-updates`
-- **Personas:** @persona:experienced-trainer
-
 
 ## Purpose
 Defines how the app discovers, downloads, verifies and activates the newest published Content Pack of the user's chosen channel, stays fully usable offline from a bundled baseline, and lets testers switch between stable and beta content.

@@ -1,7 +1,4 @@
 # barkdoku-puzzle Specification
-- **Feature Map Section:** `barkdoku-puzzle`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Provides a spatial deduction puzzle game (Barkdoku) that models canine territory, personal space, and line-of-sight reactivity management on an N x N partitioned grid.

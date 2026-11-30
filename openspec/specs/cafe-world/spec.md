@@ -1,7 +1,4 @@
 # cafe-world Specification
-- **Feature Map Section:** `cafe-world`
-- **Personas:** @persona:experienced-trainer
-
 
 ## Purpose
 

@@ -1,7 +1,4 @@
 # daily-walk Specification
-- **Feature Map Section:** `daily-walk`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Provides a short, fresh daily Stage ("El Paseo del Día") that acts as a cognitive warm-up, protects the streak, and establishes standardized scoring for future leaderboards without advancing campaign nodes or altering the Dog's persistent Learning Attributes.

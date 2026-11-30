@@ -1,7 +1,4 @@
 # canine-posture Specification
-- **Feature Map Section:** `canine-posture`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Lets the user read the Dog's body language during a walking Stage (where it looks, what its head, ears and tail do, whether it sniffs, plants or marks) on the walking Dog and on the Dog portrait in the HUD, so the user learns to read a real dog.

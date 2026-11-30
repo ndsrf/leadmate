@@ -1,7 +1,4 @@
 # dog-basics-world Specification
-- **Feature Map Section:** `dog-basics-world`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Teaches new owners the basics of living with a dog as a dog: their dog's quirks have names, no humanising, home is for resting, and calm comes before learning. These basics come before any outdoor leash work, in the first World of the trail.

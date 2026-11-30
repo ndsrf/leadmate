@@ -1,7 +1,4 @@
 # simulation-telemetry Specification
-- **Feature Map Section:** `simulation-telemetry`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Defines the data contract the simulation emits to the app shell when a Stage ends, so results can be shown, stored and mocked.

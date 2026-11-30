@@ -1,7 +1,4 @@
 # lesson-illustrations Specification
-- **Feature Map Section:** `lesson-illustrations`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 

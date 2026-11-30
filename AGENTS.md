@@ -1,13 +1,13 @@
 # Agent Operating Rules (`AGENTS.md`)
 
-This repository is structured for an AI-native engineering workflow. Every agent and contributor (human or AI, any vendor) operating in this repo MUST follow these rules. Tool-specific wiring lives in [`docs/agent-adapters.md`](docs/agent-adapters.md); this file stays tool-agnostic.
+This repository is structured for an AI-native engineering workflow. Every agent and contributor (human or AI, any vendor) operating in this repo MUST follow these rules.
 
 ## 1. Mandatory Pre-Change Context
 
 Before proposing or implementing any change, you MUST read:
 
 1. [`docs/feature-map.md`](docs/feature-map.md) — Canonical feature names, spec sections, and UI selectors/testIDs.
-2. [`docs/glossary.md`](docs/glossary.md) and [`GLOSSARY.md`](GLOSSARY.md) — Canonical domain terms and explicitly banned synonyms.
+2. [`GLOSSARY.md`](GLOSSARY.md) — Canonical domain terms and explicitly banned synonyms.
 3. [`docs/personas.md`](docs/personas.md) — Supported `@persona:` tags and user mental models.
 4. [`docs/non-goals.md`](docs/non-goals.md) — Explicit product guardrails to prevent scope creep.
 5. [`docs/security-boundaries.md`](docs/security-boundaries.md) — Data classification, secret isolation, and context boundaries.
@@ -44,7 +44,7 @@ Before proposing or implementing any change, you MUST read:
 - Every folder under `openspec/specs/<feature>/spec.md` MUST correspond 1:1 to a top-level section in [`docs/feature-map.md`](docs/feature-map.md).
 - **Update existing specs in place** instead of creating new top-level spec folders per ticket.
 - Never add a new folder under `openspec/specs/` unless the corresponding top-level feature section has first been approved and added to `docs/feature-map.md`.
-- All specs MUST use canonical terms from `docs/glossary.md` and valid `@persona:` tags from `docs/personas.md`.
+- All specs MUST use canonical terms from [`GLOSSARY.md`](GLOSSARY.md) and valid `@persona:` tags from [`docs/personas.md`](docs/personas.md).
 - Run `npm run lint:docs` after any documentation or spec edit.
 
 ## 5. Guardrails & Verification Integrity
@@ -71,7 +71,14 @@ Before proposing or implementing any change, you MUST read:
   - `.agents/skills/grill-with-docs/SKILL.md` (composes `grilling` and `domain-modeling`)
   - `.agents/skills/code-review/SKILL.md`
 - **Repository Path Overrides:**
-  - Write glossary terms to [`docs/glossary.md`](docs/glossary.md) and [`GLOSSARY.md`](GLOSSARY.md).
+  - Write glossary terms to [`GLOSSARY.md`](GLOSSARY.md).
   - Write ADRs to `docs/adr/NNNN-<slug>.md` (4-digit numbering matching existing ADRs).
   - Write behavioral requirement deltas in place under [`openspec/specs/`](openspec/specs/) matching [`docs/feature-map.md`](docs/feature-map.md) 1:1.
   - For `/code-review`, treat `openspec/specs/` and `docs/feature-map.md` as the primary spec sources.
+
+## 9. Agent Harness Configuration
+
+- **Antigravity CLI (`agy`):** Reads `AGENTS.md` automatically at repository root. Pre-tool hook in `.agents/hooks/pre-tool-guard.sh` protects verification harnesses and checks 1:1 OpenSpec feature map anchoring.
+- **Claude Code (`claude`):** Reads `AGENTS.md`. Exclude build artifacts via `.claudeignore`.
+- **Cursor:** Configuration points agents to `AGENTS.md` and `docs/feature-map.md`. Ignore rules in `.cursorignore`.
+- **Orca Orchestration Environment:** Use git worktrees (`git worktree add <path> <branch>`) for isolated parallel tasks.

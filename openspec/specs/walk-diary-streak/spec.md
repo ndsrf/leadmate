@@ -1,7 +1,4 @@
 # walk-diary-streak Specification
-- **Feature Map Section:** `walk-diary-streak`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Closes the habit loop between virtual simulation and real-world dog walking by logging homework exercise outcomes in a Walk Diary and tracking a daily activity streak.

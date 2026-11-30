@@ -1,7 +1,4 @@
 # walk-novelty Specification
-- **Feature Map Section:** `walk-novelty`
-- **Personas:** @persona:experienced-trainer
-
 
 ## Purpose
 Makes an unpredictable walk truly unpredictable: each kind of change the Handler makes loses its effect when repeated and recovers with time, so the Dog keeps paying attention only to a Handler who varies direction, pace and stops.

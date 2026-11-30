@@ -1,7 +1,4 @@
 # ground-cover Specification
-- **Feature Map Section:** `ground-cover`
-- **Personas:** @persona:experienced-trainer
-
 
 ## Purpose
 Defines the flat, cosmetic floor of a Stage: per-theme surfaces laid in patches along the Pathway, small flat decorations, and how the ground is drawn cheaply.

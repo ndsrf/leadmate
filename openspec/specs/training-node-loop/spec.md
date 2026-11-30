@@ -1,7 +1,4 @@
 # training-node-loop Specification
-- **Feature Map Section:** `training-node-loop`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Defines the standardized four-step structure every Node follows, and the data that describes a Node, so lessons and practice are consistent across content.

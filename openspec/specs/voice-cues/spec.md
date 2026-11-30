@@ -1,7 +1,4 @@
 # voice-cues Specification
-- **Feature Map Section:** `voice-cues`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Defines the proactive Cue used to reorient the Dog before it fixates, and the audio options for the Cue.

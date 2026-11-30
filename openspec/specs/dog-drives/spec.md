@@ -1,7 +1,4 @@
 # dog-drives Specification
-- **Feature Map Section:** `dog-drives`
-- **Personas:** @persona:puppy-raiser
-
 
 ## Purpose
 Defines how the Dog decides where to go, through replaceable Drives, so different scenarios can make it behave differently while staying repeatable.

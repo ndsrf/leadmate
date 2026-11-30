@@ -692,3 +692,48 @@ _Avoid_: User id, device id, distinct id
 **App Session**:
 One stretch of app use, starting at launch or on returning to the foreground after at least 30 minutes away. It is not a Stage and not a Stretch.
 _Avoid_: Session (alone), visit
+
+## Banned Synonyms
+
+The deterministic doc linter (`scripts/lint-docs.mjs`) parses this table and fails CI if any banned synonym appears in `openspec/specs/`.
+
+| Banned Synonym | Use Canonical Term Instead |
+| --- | --- |
+| `Stimulus` | `Distractor` |
+| `App layer` | `Shell` |
+| `UI layer` | `Shell` |
+| `Motivation` | `Drive` |
+| `sniff point` | `Scent Spot` |
+| `Wall collision` | `Boundary` |
+| `invisible wall` | `Boundary` |
+| `Collider` | `Obstacle` |
+| `solid prop` | `Obstacle` |
+| `Working length` | `Effective Leash Length` |
+| `gathered length` | `Effective Leash Length` |
+| `Reeling` | `Leash Gathering` |
+| `pulling in` | `Leash Gathering` |
+| `treat button` | `Marker` |
+| `clicker` | `Marker` |
+| `Accuracy rating` | `Marker timing grade` |
+| `timing score` | `Marker timing grade` |
+| `Late mark` | `Late Marker press` |
+| `Timing circle` | `Telegraph Ring` |
+| `target ring` | `Telegraph Ring` |
+| `beat ring` | `Telegraph Ring` |
+| `assist mode` | `Timing Assist` |
+| `easy mode` | `Timing Assist` |
+| `look-back` | `Check-in` |
+| `Body block` | `Handler Shielding` |
+| `physical shield` | `Handler Shielding` |
+| `Mini-stage` | `Encounter` |
+| `Encounter chain` | `Encounter Series` |
+| `bite training` | `Close Exercise Stage` |
+| `bite exercise` | `Close Exercise Stage` |
+| `chatbot` | `LeadMate Simulator` |
+| `AI assistant` | `LeadMate Simulator` |
+| `factory reset` | `Reset Progress` |
+| `lesson pack` | `Content Pack` |
+| `release track` | `Channel` |
+| `embedded pack` | `Baseline` |
+| `default pack` | `Baseline` |
+

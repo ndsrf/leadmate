@@ -1,7 +1,4 @@
 # first-run-coaching Specification
-- **Feature Map Section:** `first-run-coaching`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Gives a new user drawn, non-blocking help (Coach marks and a Hint) on the Stage itself: where the controls are and a warning when another dog approaches, each shown once so experienced users are never nagged.

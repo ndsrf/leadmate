@@ -1,7 +1,4 @@
 # leash-physics Specification
-- **Feature Map Section:** `leash-physics`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Defines how the leash behaves and is shown in the simulation, including tension measurement, visual states, Handler movement control, and the Poste technique.

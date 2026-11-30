@@ -1,7 +1,4 @@
 # image-duel-checkpoint Specification
-- **Feature Map Section:** `image-duel-checkpoint`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Adds a Checkpoint question kind where the user chooses the better of two stacked images, to make the quiz more engaging and to teach by showing good and poor handling rather than describing it.

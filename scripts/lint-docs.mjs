@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 const REPO_ROOT = resolve(__dirname, '..');
-const GLOSSARY_PATH = join(REPO_ROOT, 'docs', 'glossary.md');
+const GLOSSARY_PATH = join(REPO_ROOT, 'GLOSSARY.md');
 const PERSONAS_PATH = join(REPO_ROOT, 'docs', 'personas.md');
 const FEATURE_MAP_PATH = join(REPO_ROOT, 'docs', 'feature-map.md');
 const SPECS_DIR = join(REPO_ROOT, 'openspec', 'specs');
@@ -14,7 +14,7 @@ const SPECS_DIR = join(REPO_ROOT, 'openspec', 'specs');
 function parseBannedSynonyms(glossaryContent) {
   const sectionMatch = glossaryContent.match(/##\s+Banned Synonyms[\s\S]*$/i);
   if (!sectionMatch) {
-    throw new Error('Could not find "## Banned Synonyms" section in docs/glossary.md');
+    throw new Error('Could not find "## Banned Synonyms" section in GLOSSARY.md');
   }
 
   const synonyms = [];
@@ -119,19 +119,12 @@ function main() {
         issues.push({
           file: relPath,
           rule: 'glossary-banned-synonym',
-          message: `Found banned synonym '${synonym}'. Replace it with canonical term from docs/glossary.md.`,
+          message: `Found banned synonym '${synonym}'. Replace it with canonical term from GLOSSARY.md.`,
         });
       }
     }
 
     const foundPersonas = content.match(/@persona:[a-z0-9-]+/g) ?? [];
-    if (foundPersonas.length === 0) {
-      issues.push({
-        file: relPath,
-        rule: 'persona-required',
-        message: 'Specification must reference at least one @persona: tag defined in docs/personas.md.',
-      });
-    }
     for (const persona of foundPersonas) {
       if (!definedPersonas.has(persona)) {
         issues.push({

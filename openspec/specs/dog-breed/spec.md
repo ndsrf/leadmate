@@ -1,7 +1,4 @@
 # dog-breed Specification
-- **Feature Map Section:** `dog-breed`
-- **Personas:** @persona:puppy-raiser
-
 
 ## Purpose
 Defines the fixed catalog of Dog breeds, their size, weight and coat attributes, how the chosen breed is stored on the Dog, and how it is drawn in the shell. Breed is cosmetic and a weight hint only.

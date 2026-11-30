@@ -1,7 +1,4 @@
 # reward-timing Specification
-- **Feature Map Section:** `reward-timing`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Defines how a Fixation ends, the Reward Window that opens afterwards, and how the Marker is recorded.

@@ -1,7 +1,4 @@
 # dog-reactivity Specification
-- **Feature Map Section:** `dog-reactivity`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Expresses the Dog's Arousal visibly and audibly across distinct Reaction Tiers, so approaching Distractors elicit readable physical escalation and audible vocalizations, allowing the Handler to recognize early warning signs before the Dog reaches full reactivity.

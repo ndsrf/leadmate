@@ -1,7 +1,4 @@
 # scent-drive Specification
-- **Feature Map Section:** `scent-drive`
-- **Personas:** @persona:puppy-raiser
-
 
 ## Purpose
 Makes the Dog want what real dogs want on a walk: to reach and sniff interesting smells. Scent Spots in a scenario pull the Dog, more so on Autopilot, and some make it Plant or mark, so the Handler has to choose between granting a sniff and winning the Dog's attention back.

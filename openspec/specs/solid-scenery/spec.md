@@ -1,7 +1,4 @@
 # solid-scenery Specification
-- **Feature Map Section:** `solid-scenery`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Defines scenery as physical and varied: Obstacles that block the Handler and the Dog, leash wraps around them, dense and varied prop placement, and the guarantee that a Stage stays winnable.

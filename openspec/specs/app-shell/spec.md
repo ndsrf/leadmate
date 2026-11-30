@@ -1,7 +1,4 @@
 # app-shell Specification
-- **Feature Map Section:** `app-shell`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Defines how the app starts and moves between screens: the branded Splash, routing by onboarding state, the World Map as the main screen, and one place that decides which screen shows.

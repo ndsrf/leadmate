@@ -1,7 +1,4 @@
 # power-efficiency Specification
-- **Feature Map Section:** `power-efficiency`
-- **Personas:** @persona:experienced-trainer
-
 
 ## Purpose
 Keeps the app's CPU, GPU and battery use low so that a play session does not heat the phone or drain the battery, and so that nothing runs when the user is not looking at the game.

@@ -1,7 +1,4 @@
 # activity-diary Specification
-- **Feature Map Section:** `activity-diary`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Keeps a dated record of what the user did with their Dog and lets them browse it day by day, as a month calendar or as a list of the days with activity.

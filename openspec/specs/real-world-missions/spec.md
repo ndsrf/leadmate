@@ -1,7 +1,4 @@
 # real-world-missions Specification
-- **Feature Map Section:** `real-world-missions`
-- **Personas:** @persona:experienced-trainer
-
 
 ## Purpose
 Turns simulator training into real walks. Each Stretch of a World ends in a Mission that sets one concrete real-world target. The user checks it in on a later day, and the Mission helps them correct what went wrong before the trail moves on.

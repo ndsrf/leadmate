@@ -1,7 +1,4 @@
 # progress-reset Specification
-- **Feature Map Section:** `progress-reset`
-- **Personas:** @persona:first-time-owner
-
 
 ## Purpose
 Defines Reset Progress: a confirmed return of this device's Dog to its first-run state, offered only while signed out. It ends any Pairing but never changes the account's Dog.

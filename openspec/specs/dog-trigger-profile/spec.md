@@ -1,7 +1,4 @@
 # dog-trigger-profile Specification
-- **Feature Map Section:** `dog-trigger-profile`
-- **Personas:** @persona:reactive-dog-handler
-
 
 ## Purpose
 Defines the Dog's Trigger Profile, which makes the virtual Dog resemble the owner's real dog by setting how strongly it reacts to each kind of Distractor.
