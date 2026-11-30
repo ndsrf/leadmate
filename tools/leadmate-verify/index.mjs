@@ -7,16 +7,59 @@ export const DEFAULT_BUNDLE_PATH = 'file://' + resolve('bundle/dist/index.html')
 export const DEFAULT_SHELL_URL = process.env.SHELL_URL || 'http://localhost:8081';
 
 export const VERIFY_ACTIONS = {
-  'status': 'Queries current simulation state snapshot',
-  'step': 'Advances simulation by specified seconds or ticks: --seconds <n>',
-  'move': 'Moves Handler freely in simulation: --direction <w|s|a|d|x,y> --seconds <n> --quick',
-  'cue': 'Simulates calling a Cue ("Let\'s Go" or "Leave It"): --cue <lets-go|leave-it>',
-  'pause': 'Pauses active simulation stage',
-  'resume': 'Resumes paused simulation stage',
-  'mark': 'Simulates a Marker press event on the active stage',
-  'shell': 'Inspects or navigates the React Native shell app outside the simulator: --url <url>',
-  'play': 'Launches an interactive browser window to freely play with the simulator or shell',
+  status: 'Queries current simulation state snapshot',
+  move: 'Moves Handler freely in simulation: --direction <w|s|a|d|x,y> --seconds <n> --quick',
+  cue: 'Simulates calling a Cue ("Let\'s Go" or "Leave It"): --cue <lets-go|leave-it>',
+  pause: 'Pauses active simulation stage',
+  resume: 'Resumes paused simulation stage',
+  mark: 'Simulates a Marker press event on the active stage',
+  shell: 'Inspects or navigates the React Native shell app outside the simulator: --url <url>',
+  play: 'Launches an interactive browser window to freely play with the simulator or shell',
 };
+
+const CARDINAL_KEYS = {
+  up: 'KeyW',
+  w: 'KeyW',
+  forward: 'KeyW',
+  down: 'KeyS',
+  s: 'KeyS',
+  backward: 'KeyS',
+  left: 'KeyA',
+  a: 'KeyA',
+  right: 'KeyD',
+  d: 'KeyD',
+};
+
+const CUE_KEYS = {
+  'lets-go': { key: 'KeyC', type: 'lets-go' },
+  'leave-it': { key: 'KeyL', type: 'leave-it' },
+};
+
+async function readSimSnapshot(page, { includeMeters = false, beforePos = null } = {}) {
+  return page.evaluate(({ withMeters, before }) => {
+    const s = window.__leadmate?.scene?.();
+    if (!s || !s.sim) return null;
+    const handler = s.sim.handler ? { x: s.sim.handler.x, y: s.sim.handler.y } : null;
+    const snap = {
+      time: s.sim.time,
+      reaction_tier: s.sim.tier,
+      dog_mode: s.sim.dogMode,
+      tension_ratio: s.sim.tensionRatio ?? (s.sim.leash ? s.sim.leash.ratio : null),
+      handler,
+      dog: s.sim.dog ? { x: s.sim.dog.x, y: s.sim.dog.y } : null,
+      is_paused: Boolean(s.isPaused),
+    };
+    if (withMeters) {
+      snap.meters = s.sim.meters ? s.sim.meters.map((m) => ({ id: m.id, value: m.value, target: m.target })) : [];
+    }
+    if (before && handler) {
+      snap.distance_walked = Number(Math.hypot(handler.x - before.x, handler.y - before.y).toFixed(2));
+    } else if (before !== null) {
+      snap.distance_walked = 0;
+    }
+    return snap;
+  }, { withMeters: includeMeters, before: beforePos });
+}
 
 export async function runVerifyCli(options = {}) {
   const {
@@ -89,8 +132,6 @@ export async function runVerifyCli(options = {}) {
           };
         });
         if (screenshotPath) await page.screenshot({ path: screenshotPath });
-        if (tracePath) await context.tracing.stop({ path: tracePath });
-        await browser.close();
         return {
           status: 'ok',
           command: 'shell',
@@ -99,8 +140,6 @@ export async function runVerifyCli(options = {}) {
           artifacts: { screenshot: screenshotPath ?? undefined, trace: tracePath ?? undefined },
         };
       } catch (err) {
-        if (tracePath) await context.tracing.stop({ path: tracePath }).catch(() => {});
-        await browser.close().catch(() => {});
         return {
           status: 'unreachable',
           command: 'shell',
@@ -118,7 +157,6 @@ export async function runVerifyCli(options = {}) {
         new Promise((resolve) => page.on('close', resolve)),
         new Promise((resolve) => setTimeout(resolve, timeoutMs)),
       ]);
-      await browser.close().catch(() => {});
       return { status: 'ok', command: 'play', target: targetUrl };
     }
 
@@ -128,62 +166,20 @@ export async function runVerifyCli(options = {}) {
     let resultState = null;
 
     if (command === 'status') {
-      resultState = await page.evaluate(() => {
-        const s = window.__leadmate?.scene?.();
-        if (!s || !s.sim) return null;
-        return {
-          time: s.sim.time,
-          reaction_tier: s.sim.tier,
-          dog_mode: s.sim.dogMode,
-          tension_ratio: s.sim.tensionRatio ?? (s.sim.leash ? s.sim.leash.ratio : null),
-          handler: s.sim.handler ? { x: s.sim.handler.x, y: s.sim.handler.y } : null,
-          dog: s.sim.dog ? { x: s.sim.dog.x, y: s.sim.dog.y } : null,
-          meters: s.sim.meters ? s.sim.meters.map((m) => ({ id: m.id, value: m.value, target: m.target })) : [],
-          is_paused: Boolean(s.isPaused),
-        };
-      });
-    } else if (command === 'step') {
-      resultState = await page.evaluate((secs) => {
-        const s = window.__leadmate?.scene?.();
-        if (!s || !s.sim) return null;
-        const ticks = Math.round(secs * 30);
-        for (let i = 0; i < ticks; i++) {
-          if (s.stepSimulation) s.stepSimulation();
-          else if (s.simTick) s.simTick();
-        }
-        return {
-          time: s.sim.time,
-          reaction_tier: s.sim.tier,
-          dog_mode: s.sim.dogMode,
-        };
-      }, stepSeconds);
+      resultState = await readSimSnapshot(page, { includeMeters: true });
     } else if (command === 'move') {
       const beforePos = await page.evaluate(() => {
         const s = window.__leadmate?.scene?.();
         return s?.sim?.handler ? { x: s.sim.handler.x, y: s.sim.handler.y } : null;
       });
 
-      const cardinalMap = {
-        up: 'KeyW',
-        w: 'KeyW',
-        forward: 'KeyW',
-        down: 'KeyS',
-        s: 'KeyS',
-        backward: 'KeyS',
-        left: 'KeyA',
-        a: 'KeyA',
-        right: 'KeyD',
-        d: 'KeyD',
-      };
-
       const normalizedDir = String(direction).toLowerCase().trim();
-      if (cardinalMap[normalizedDir]) {
-        const key = cardinalMap[normalizedDir];
-        if (quick) await page.keyboard.down('ShiftLeft');
+      const cardinalKey = CARDINAL_KEYS[normalizedDir];
+      if (cardinalKey) {
+        const key = quick ? 'Digit2' : cardinalKey;
         await page.keyboard.down(key);
         await page.waitForTimeout(Math.round(stepSeconds * 1000));
         await page.keyboard.up(key);
-        if (quick) await page.keyboard.up('ShiftLeft');
       } else if (normalizedDir.includes(',')) {
         const [rawDx, rawDy] = normalizedDir.split(',').map(Number);
         const dx = Number.isFinite(rawDx) ? rawDx : 1;
@@ -204,27 +200,13 @@ export async function runVerifyCli(options = {}) {
           if (s && s.joy?.id === 999) s.joy = null;
         });
       } else {
-        await page.keyboard.down('KeyW');
+        const fallbackKey = quick ? 'Digit2' : 'KeyW';
+        await page.keyboard.down(fallbackKey);
         await page.waitForTimeout(Math.round(stepSeconds * 1000));
-        await page.keyboard.up('KeyW');
+        await page.keyboard.up(fallbackKey);
       }
 
-      resultState = await page.evaluate((before) => {
-        const s = window.__leadmate?.scene?.();
-        if (!s || !s.sim) return null;
-        const curHandler = s.sim.handler ? { x: s.sim.handler.x, y: s.sim.handler.y } : null;
-        const distWalked = before && curHandler ? Math.hypot(curHandler.x - before.x, curHandler.y - before.y) : 0;
-        return {
-          time: s.sim.time,
-          reaction_tier: s.sim.tier,
-          dog_mode: s.sim.dogMode,
-          tension_ratio: s.sim.tensionRatio ?? (s.sim.leash ? s.sim.leash.ratio : null),
-          handler: curHandler,
-          dog: s.sim.dog ? { x: s.sim.dog.x, y: s.sim.dog.y } : null,
-          distance_walked: Number(distWalked.toFixed(2)),
-          is_paused: Boolean(s.isPaused),
-        };
-      }, beforePos);
+      resultState = await readSimSnapshot(page, { beforePos });
     } else if (command === 'pause' || command === 'resume') {
       resultState = await page.evaluate((cmd) => {
         const s = window.__leadmate?.scene?.();
@@ -234,49 +216,28 @@ export async function runVerifyCli(options = {}) {
       }, command);
     } else if (command === 'mark') {
       await page.keyboard.press('Space');
-      resultState = await page.evaluate(() => {
+      await page.evaluate(() => {
         const s = window.__leadmate?.scene?.();
         if (s && s.markerPressed !== undefined) s.markerPressed = true;
-        if (!s || !s.sim) return null;
-        return {
-          time: s.sim.time,
-          reaction_tier: s.sim.tier,
-          dog_mode: s.sim.dogMode,
-          tension_ratio: s.sim.tensionRatio ?? (s.sim.leash ? s.sim.leash.ratio : null),
-          handler: s.sim.handler ? { x: s.sim.handler.x, y: s.sim.handler.y } : null,
-          dog: s.sim.dog ? { x: s.sim.dog.x, y: s.sim.dog.y } : null,
-          is_paused: Boolean(s.isPaused),
-        };
       });
+      resultState = await readSimSnapshot(page);
     } else if (command === 'cue') {
-      const isLeave = String(cueType).toLowerCase().includes('leave');
-      await page.keyboard.press(isLeave ? 'KeyL' : 'KeyC');
+      const normalizedCue = String(cueType).toLowerCase().trim();
+      const cueSpec = CUE_KEYS[normalizedCue] ?? CUE_KEYS['lets-go'];
+      await page.keyboard.press(cueSpec.key);
       await page.waitForTimeout(100);
-      resultState = await page.evaluate((type) => {
+      await page.evaluate((type) => {
         const s = window.__leadmate?.scene?.();
         if (s && s.cuePressed === null) s.cuePressed = type;
-        if (!s || !s.sim) return null;
-        return {
-          time: s.sim.time,
-          reaction_tier: s.sim.tier,
-          dog_mode: s.sim.dogMode,
-          tension_ratio: s.sim.tensionRatio ?? (s.sim.leash ? s.sim.leash.ratio : null),
-          handler: s.sim.handler ? { x: s.sim.handler.x, y: s.sim.handler.y } : null,
-          dog: s.sim.dog ? { x: s.sim.dog.x, y: s.sim.dog.y } : null,
-          is_paused: Boolean(s.isPaused),
-        };
-      }, isLeave ? 'leave-it' : 'lets-go');
+      }, cueSpec.type);
+      resultState = await readSimSnapshot(page);
+    } else {
+      throw new Error(`Unknown command '${command}'. Expected one of: ${Object.keys(VERIFY_ACTIONS).join(', ')}`);
     }
 
     if (screenshotPath) {
       await page.screenshot({ path: screenshotPath });
     }
-
-    if (tracePath) {
-      await context.tracing.stop({ path: tracePath });
-    }
-
-    await browser.close();
 
     return {
       status: 'ok',
@@ -289,16 +250,17 @@ export async function runVerifyCli(options = {}) {
       },
     };
   } catch (err) {
-    if (tracePath) {
-      await context.tracing.stop({ path: tracePath }).catch(() => {});
-    }
-    await browser.close().catch(() => {});
     return {
       status: 'error',
       command,
       error: err.message,
       console_errors: consoleErrors,
     };
+  } finally {
+    if (tracePath) {
+      await context.tracing.stop({ path: tracePath }).catch(() => {});
+    }
+    await browser.close().catch(() => {});
   }
 }
 

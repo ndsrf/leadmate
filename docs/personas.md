@@ -19,7 +19,7 @@ Every specification in `openspec/specs/` MUST reference valid `@persona:` tags d
 ## `@persona:experienced-trainer`
 
 - **Context:** Professional trainers, behavior consultants, and experienced handlers seeking precision practice and standardized metrics.
-- **Primary Workflow:** Uses "El Paseo del Día" (Daily Stage) and World 4+ stages to hone split-second Marker timing, test boundary-wrapping physics, and benchmark Sintonía duration for leaderboard scores.
+- **Primary Workflow:** Uses "El Paseo del Día" (Daily Stage) and World 4+ stages to hone split-second Marker timing, test boundary-wrapping physics, and track personal Sintonía duration and handling-score metrics.
 - **Simulator Needs:** Deterministic, seeded physics; full telemetry on latency; customizable leash lengths and equipment profiles; pure reproducible simulation runs.
 - **Communication Expectations:** Rigorous canine behavioral science terminology; precise latency and tension ratios; detailed data breakdowns.
 

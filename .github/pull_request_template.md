@@ -14,7 +14,7 @@
 
 - [ ] Linked canonical feature section(s) in `docs/feature-map.md`: <!-- e.g. daily-walk, leash-physics, barkdoku-puzzle -->
 - [ ] Updated existing 1:1 living spec delta in `openspec/specs/<feature>/spec.md` (no orphan spec folders created)
-- [ ] Used only canonical terms from `docs/glossary.md` and valid `@persona:` tags from `docs/personas.md`
+- [ ] Used only canonical terms from `GLOSSARY.md` and valid `@persona:` tags from `docs/personas.md`
 
 ## Verification Evidence
 

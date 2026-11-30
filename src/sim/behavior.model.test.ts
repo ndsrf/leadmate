@@ -46,7 +46,7 @@ function advance(state: SimState, seconds: number, input: SimInput = noInput): S
 }
 
 describe('Simulation Behavior Invariants (fast-check model testing)', () => {
-  it('approaching a threat increases arousal and triggers fixation across arbitrary seeds', () => {
+  it('approaching a Distractor increases arousal and triggers fixation across arbitrary seeds', () => {
     fc.assert(
       fc.property(fc.integer({ min: 1, max: 10000 }), (seed) => {
         const s = createState(seed, scenario({ distractor: nearbyDistractor }));
@@ -88,7 +88,6 @@ describe('Simulation Behavior Invariants (fast-check model testing)', () => {
   it('calling cues distinguishes valid cues from mismatches and modulates arousal', () => {
     fc.assert(
       fc.property(fc.integer({ min: 1, max: 10000 }), (seed) => {
-        // 1. Food threat: "Leave It" cleanly disengages, "Let's Go" mismatches
         const sFood = createState(
           seed,
           scenario({
@@ -111,7 +110,6 @@ describe('Simulation Behavior Invariants (fast-check model testing)', () => {
         expect(sFood.arousal).toBeLessThan(arousalBeforeFood);
         expect(sFood.rewardWindow).not.toBeNull();
 
-        // 2. Moving threat: "Leave It" mismatches, "Let's Go" succeeds and drops arousal
         const sMoving = createState(
           seed,
           scenario({
@@ -141,7 +139,6 @@ describe('Simulation Behavior Invariants (fast-check model testing)', () => {
         const fixation = runUntil(s, 'fixation-start');
         expect(fixation).toBeDefined();
 
-        // Standing still allows calm to build up
         const disengagement = runUntil(s, 'disengagement', noInput);
         expect(disengagement).toBeDefined();
         expect(disengagement!.time - fixation!.time).toBeCloseTo(defaultScenario.calmSeconds, 1);
@@ -159,7 +156,6 @@ describe('Simulation Behavior Invariants (fast-check model testing)', () => {
         fc.integer({ min: 1, max: 10000 }),
         fc.double({ min: 0.05, max: 0.95, noNaN: true }),
         (seed, windowFraction) => {
-          // A: Premature marking while fixated triggers marker-reactive penalty
           const sFixated = createState(seed, scenario({ distractor: nearbyDistractor }));
           runUntil(sFixated, 'fixation-start');
           expect(sFixated.dogMode).toBe('fixated');
@@ -169,7 +165,6 @@ describe('Simulation Behavior Invariants (fast-check model testing)', () => {
           expect(sFixated.telemetry.reactiveMarkers).toBe(1);
           expect(sFixated.telemetry.hitAccuraciesMs).toHaveLength(0);
 
-          // B: Calm disengagement opens reward window, marking inside awards a hit and returns dog
           const s = createState(seed, scenario({ distractor: nearbyDistractor }));
           runUntil(s, 'disengagement', noInput);
           expect(s.dogMode).toBe('holding');
