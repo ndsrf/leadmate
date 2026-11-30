@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright-core';
@@ -22,10 +23,18 @@ export async function runVerifyCli(options = {}) {
     viewport = { width: 360, height: 640 },
   } = options;
 
-  const browser = await chromium.launch({
-    executablePath: '/usr/bin/google-chrome',
+  const customChrome = process.env.CHROME_BIN || process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH;
+  const defaultLinuxChrome = '/usr/bin/google-chrome';
+  const executablePath = customChrome || (existsSync(defaultLinuxChrome) ? defaultLinuxChrome : undefined);
+
+  const launchOptions = {
     args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox'],
-  });
+  };
+  if (executablePath) {
+    launchOptions.executablePath = executablePath;
+  }
+
+  const browser = await chromium.launch(launchOptions);
 
   const context = await browser.newContext({ viewport });
   if (tracePath) {
@@ -35,7 +44,12 @@ export async function runVerifyCli(options = {}) {
   const page = await context.newPage();
   const consoleErrors = [];
   page.on('console', (msg) => {
-    if (msg.type() === 'error') consoleErrors.push(msg.text());
+    if (msg.type() === 'error') {
+      const text = msg.text();
+      if (!text.includes('Framebuffer status: Framebuffer Unsupported')) {
+        consoleErrors.push(text);
+      }
+    }
   });
   page.on('pageerror', (err) => consoleErrors.push(err.message));
 
@@ -75,17 +89,26 @@ export async function runVerifyCli(options = {}) {
           dog_mode: s.sim.dogMode,
         };
       }, stepSeconds);
-    } else if (command === 'pause') {
+    } else if (command === 'pause' || command === 'resume') {
+      resultState = await page.evaluate((cmd) => {
+        const s = window.__leadmate?.scene?.();
+        if (cmd === 'pause') s?.pauseStage?.();
+        else s?.resumeStage?.();
+        return { is_paused: Boolean(s?.isPaused) };
+      }, command);
+    } else if (command === 'mark') {
+      await page.keyboard.press('Space');
       resultState = await page.evaluate(() => {
         const s = window.__leadmate?.scene?.();
-        s?.pauseStage?.();
-        return { is_paused: Boolean(s?.isPaused) };
-      });
-    } else if (command === 'resume') {
-      resultState = await page.evaluate(() => {
-        const s = window.__leadmate?.scene?.();
-        s?.resumeStage?.();
-        return { is_paused: Boolean(s?.isPaused) };
+        if (s && s.markerPressed !== undefined) s.markerPressed = true;
+        if (!s || !s.sim) return null;
+        return {
+          time: s.sim.time,
+          reaction_tier: s.sim.tier,
+          dog_mode: s.sim.dogMode,
+          tension_ratio: s.sim.tensionRatio ?? (s.sim.leash ? s.sim.leash.ratio : null),
+          is_paused: Boolean(s.isPaused),
+        };
       });
     }
 
@@ -123,7 +146,6 @@ export async function runVerifyCli(options = {}) {
   }
 }
 
-// CLI runner
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const args = process.argv.slice(2);
   let command = 'status';

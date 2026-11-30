@@ -5,12 +5,9 @@ import type { SimulationDebriefPayload } from '../sim/payload';
 
 describe('Dog Learning Model-Based Testing (fast-check)', () => {
   const attributeValueArb = fc.double({ min: 0, max: 1, noNaN: true });
-  const attributesArb: fc.Arbitrary<LearningAttributes> = fc.record({
-    reconnectionLatency: attributeValueArb,
-    reactivityThreshold: attributeValueArb,
-    followChance: attributeValueArb,
-    checkInFrequency: attributeValueArb,
-  });
+  const attributesArb: fc.Arbitrary<LearningAttributes> = fc.record(
+    Object.fromEntries(ATTRIBUTE_KEYS.map((key) => [key, attributeValueArb])) as Record<keyof LearningAttributes, fc.Arbitrary<number>>
+  );
 
   const payloadArb: fc.Arbitrary<SimulationDebriefPayload> = fc.record({
     durationSeconds: fc.double({ min: 1, max: 600, noNaN: true }),
@@ -91,12 +88,9 @@ describe('Dog Learning Model-Based Testing (fast-check)', () => {
     fc.assert(
       fc.property(fc.array(payloadArb, { minLength: 1, maxLength: 25 }), (walkHistory) => {
         let current = { ...DEFAULT_ATTRIBUTES };
-        let highestFloors = {
-          reconnectionLatency: floorOf(current.reconnectionLatency),
-          reactivityThreshold: floorOf(current.reactivityThreshold),
-          followChance: floorOf(current.followChance),
-          checkInFrequency: floorOf(current.checkInFrequency),
-        };
+        const highestFloors = Object.fromEntries(
+          ATTRIBUTE_KEYS.map((key) => [key, floorOf(current[key])])
+        ) as Record<keyof LearningAttributes, number>;
 
         for (const walk of walkHistory) {
           const next = updateLearning(current, walk);

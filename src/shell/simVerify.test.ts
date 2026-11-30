@@ -41,4 +41,17 @@ describe('leadmate-verify CLI & Contract Verification', () => {
     expect(parsedResume.status).toBe('ok');
     expect(parsedResume.sim_state.is_paused).toBe(false);
   }, 20000);
+
+  it('supports mark action cleanly', () => {
+    const markOut = execSync(`node "${CLI_PATH}" mark --snapshot`, {
+      cwd: REPO_ROOT,
+      encoding: 'utf8',
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+    const parsedMark = JSON.parse(markOut);
+    expect(parsedMark.status).toBe('ok');
+    expect(parsedMark.command).toBe('mark');
+    expect(parsedMark.console_errors).toEqual([]);
+    expect(parsedMark.sim_state).not.toBeNull();
+  }, 20000);
 });

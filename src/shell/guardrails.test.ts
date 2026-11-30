@@ -6,10 +6,12 @@ describe('AI-Native Guardrails', () => {
   const HOOK_PATH = path.join(REPO_ROOT, '.agents/hooks/pre-tool-guard.sh');
   const LINT_DOCS_PATH = path.join(REPO_ROOT, 'scripts/lint-docs.mjs');
 
-  function runHook(filePath: string, env: Record<string, string> = {}): { status: number; stdout: string; stderr: string } {
+  function executeHook(targetOrInput: { target?: string; input?: string }, env: Record<string, string> = {}): { status: number; stdout: string; stderr: string } {
     try {
-      const stdout = execSync(`"${HOOK_PATH}" "${filePath}"`, {
+      const cmd = targetOrInput.target ? `"${HOOK_PATH}" "${targetOrInput.target}"` : `"${HOOK_PATH}"`;
+      const stdout = execSync(cmd, {
         cwd: REPO_ROOT,
+        input: targetOrInput.input,
         env: { ...process.env, ...env },
         encoding: 'utf8',
         stdio: ['pipe', 'pipe', 'pipe'],
@@ -24,24 +26,8 @@ describe('AI-Native Guardrails', () => {
     }
   }
 
-  function runHookWithStdin(payload: string, env: Record<string, string> = {}): { status: number; stdout: string; stderr: string } {
-    try {
-      const stdout = execSync(`"${HOOK_PATH}"`, {
-        cwd: REPO_ROOT,
-        input: payload,
-        env: { ...process.env, ...env },
-        encoding: 'utf8',
-        stdio: ['pipe', 'pipe', 'pipe'],
-      });
-      return { status: 0, stdout, stderr: '' };
-    } catch (err: any) {
-      return {
-        status: err.status ?? 1,
-        stdout: err.stdout?.toString() ?? '',
-        stderr: err.stderr?.toString() ?? '',
-      };
-    }
-  }
+  const runHook = (filePath: string, env: Record<string, string> = {}) => executeHook({ target: filePath }, env);
+  const runHookWithStdin = (payload: string, env: Record<string, string> = {}) => executeHook({ input: payload }, env);
 
   describe('Pre-tool Hook (.agents/hooks/pre-tool-guard.sh)', () => {
     it('allows normal source code edits', () => {
@@ -56,8 +42,20 @@ describe('AI-Native Guardrails', () => {
       expect(res.stderr).toContain('verification harness');
     });
 
+    it('blocks edits to src/shell/guardrails.test.ts without ALLOW_VERIFY_EDIT=1', () => {
+      const res = runHook('src/shell/guardrails.test.ts', { ALLOW_VERIFY_EDIT: '0' });
+      expect(res.status).toBe(2);
+      expect(res.stderr).toContain('BLOCKED');
+      expect(res.stderr).toContain('verification harness');
+    });
+
     it('allows edits to verification harness when ALLOW_VERIFY_EDIT=1 is explicitly set', () => {
       const res = runHook('scripts/capture-portrait-evidence.mjs', { ALLOW_VERIFY_EDIT: '1' });
+      expect(res.status).toBe(0);
+    });
+
+    it('allows edits to src/shell/guardrails.test.ts when ALLOW_VERIFY_EDIT=1 is explicitly set', () => {
+      const res = runHook('src/shell/guardrails.test.ts', { ALLOW_VERIFY_EDIT: '1' });
       expect(res.status).toBe(0);
     });
 

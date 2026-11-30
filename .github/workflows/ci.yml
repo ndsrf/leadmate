@@ -1,0 +1,48 @@
+name: CI & Tier 2 Auto-Generated View Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    name: Quality Gates & Generated Views
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Doc Governance Lint
+        run: npm run lint:docs
+
+      - name: Validate Content Schema
+        run: npm run content:validate
+
+      - name: Compile Simulation Bundle & Embed
+        run: npm run sim:embed
+
+      - name: Verify Tier 2 Auto-Generated Views Did Not Drift
+        run: |
+          git status --porcelain bundle/dist/ bundle/src/tokens.generated.ts src/shell/simHtml.generated.ts
+          git diff --exit-code bundle/dist/ bundle/src/tokens.generated.ts src/shell/simHtml.generated.ts
+
+      - name: Run Typecheck
+        run: npm run typecheck
+
+      - name: Run Model-Based Invariant Tests
+        run: npm run test:model
+
+      - name: Run Full Test Suite
+        run: npm test

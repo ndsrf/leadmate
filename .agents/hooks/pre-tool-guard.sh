@@ -54,7 +54,7 @@ ABS_PATH="/$(normalize_path "$ABS_PATH")"
 REL_PATH="${ABS_PATH#"$REPO_ROOT/"}"
 
 # 1. Protect verification harnesses against agent reward hacking
-if [[ "$REL_PATH" == tools/* || "$REL_PATH" == "tools" || "$REL_PATH" == scripts/capture-portrait-evidence.mjs || "$REL_PATH" == scripts/content-validate.mjs || "$REL_PATH" == test/pre-tool-guard.test.ts ]]; then
+if [[ "$REL_PATH" == tools/* || "$REL_PATH" == "tools" || "$REL_PATH" == scripts/capture-portrait-evidence.mjs || "$REL_PATH" == scripts/content-validate.mjs || "$REL_PATH" == src/shell/guardrails.test.ts ]]; then
   if [[ "${ALLOW_VERIFY_EDIT:-0}" != "1" ]]; then
     block "Edits to verification harness '$REL_PATH' are protected. Do not change the verification harness to make failing checks pass; ask a human to re-run with ALLOW_VERIFY_EDIT=1 if the change is intentional."
   fi
