@@ -104,6 +104,53 @@ flowchart TD
 
 Every agent operating in this repository must follow [`AGENTS.md`](AGENTS.md) and pass all gates in `npm run check` before changes are considered done. Pull requests must use [`.github/pull_request_template.md`](.github/pull_request_template.md) with explicit **AI Assistance** disclosures and verification evidence.
 
+## Commands Reference
+
+The table below summarizes all primary `npm` scripts available in the repository:
+
+### Quality Gates & Verification
+
+| Goal | Command | Details |
+| --- | --- | --- |
+| **Run all quality gates** | `npm run check` | Doc linting + bundle embed + typecheck + full test suite |
+| **Doc governance linting** | `npm run lint:docs` | Verifies glossary terms, persona tags, and 1:1 spec anchoring |
+| **Fast model-based tests** | `npm run test:model` | `fast-check` generative property invariant tests (`*.model.test.ts`) |
+| **Headless verification CLI** | `npm run verify:cli -- status --snapshot` | Drives simulation in headless Playwright; dumps JSON state |
+| **Typecheck shell & bundle** | `npm run typecheck` | Validates TypeScript across Expo shell and Phaser bundle |
+| **Run unit & integration tests** | `npm test` | Runs the full Jest test suite (3,900+ tests) |
+
+### Development & Simulation
+
+| Goal | Command | Details |
+| --- | --- | --- |
+| **Local simulation preview** | `npm run sim:dev` | Starts Vite dev server on `http://localhost:5173` for pure bundle |
+| **Build simulation bundle** | `npm run sim:build` | Generates HUD tokens and compiles single-file bundle |
+| **Embed simulation in shell** | `npm run sim:embed` | Compiles and inlines bundle into React Native asset storage |
+| **Render HUD art tokens** | `npm run art:hud` | Generates HUD art SVG and pixel tokens |
+
+### Running the App Shell
+
+| Goal | Command | Details |
+| --- | --- | --- |
+| **Run shell in desktop web** | `npm run web` | Launches Expo web in browser with bundle in iframe |
+| **Start Expo dev server** | `npm start` | Builds beta content, embeds sim, and starts Expo Metro |
+| **Run on Android dev build** | `npm run android` | Embeds sim and launches Android dev build |
+| **Run on iOS dev build** | `npm run ios` | Embeds sim and launches iOS dev build |
+
+### Content Packs & Release Pipeline
+
+| Goal | Command | Details |
+| --- | --- | --- |
+| **Validate content pack schemas** | `npm run content:validate` | Validates lessons, scenarios, and audio against YAML schemas |
+| **Build content pack manifests** | `npm run content:build` | Compiles content-addressed hashed files into `dist/content/` |
+| **Watch content during editing** | `npm run content:watch` | Auto-recompiles content packs on file edits |
+| **Promote content to stable** | `npm run content:promote` | Promotes beta content to stable and regenerates baseline |
+| **Publish to remote storage** | `npm run content:publish` | Uploads hashed files and `latest.json` pointer to Supabase |
+| **Pre-release integrity check** | `npm run content:release-check` | Comprehensive validation of packs before store releases |
+| **Regenerate simulation baseline** | `npm run gen:baseline` | Generates deterministic simulation baseline hashes |
+| **Package media assets** | `npm run gen:pack-media` | Packages audio and sprite media for distribution |
+| **Full release preparation** | `npm run release:prepare` | Complete automated release preparation gate |
+
 ## Layout
 
 | Path | What |
