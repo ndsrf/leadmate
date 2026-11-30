@@ -79,7 +79,28 @@ flowchart LR
   - **Type Safety (`npm run typecheck`):** Strict TypeScript validation across both the React Native Expo shell and the Phaser 3 bundle.
   - **Pure Simulation Invariants (`src/sim/purity.test.ts`):** Guarantees zero DOM, zero React Native, and zero unseeded randomness in `src/sim/`.
 
-### 3. Agent Operating Rules
+### 3. Deterministic Verification Stack & Model-Based Testing
+
+LeadMate employs a multi-tiered verification stack combining deterministic unit tests, generative property testing, and an agent-facing verification CLI:
+
+```mermaid
+flowchart TD
+    A["1. Unit Tests (Jest)<br/>Math · Geometry · Screen state"] --> B["2. Model-Based Invariants (fast-check)<br/>Leash bounds · Milestone floors · Random walks"]
+    B --> C["3. Verification CLI (Playwright)<br/>tools/leadmate-verify/ · JSON Snapshots · Traces"]
+    C --> D["4. Baseline Integrity Checks<br/>Content Schemas · Bundle Hashes"]
+```
+
+1. **Model-Based Invariant Testing (`npm run test:model` via `fast-check`):**
+   - **Leash Physics (`src/sim/leash.model.test.ts`):** Fuzzes hundreds of randomized 2D coordinate configurations, asserting that `tensionRatio` is strictly finite, non-negative, never `NaN`, and that tension states (`slack`, `taut`, `rigid`) partition without gaps.
+   - **Learning Model (`src/shell/learning.model.test.ts`):** Simulates random generative sequences of walk debrief payloads, proving that Learning Attributes remain bounded in $[0, 1]$ and that once an attribute reaches a milestone floor ($\ge 0.33, \ge 0.66$), it can **never** regress below that floor.
+2. **Headless Verification CLI (`npm run verify:cli`):**
+   - A token-efficient Playwright wrapper (`tools/leadmate-verify/index.mjs`) that drives the simulation headlessly and outputs structured JSON snapshots:
+     ```bash
+     npm run verify:cli -- status --snapshot
+     ```
+   - Emits clean JSON snapshots (simulation tick, reaction tier, dog mode, handler/dog positions, tension ratio) alongside optional PNG screenshots and Playwright trace ZIPs.
+
+### 4. Agent Operating Rules
 
 Every agent operating in this repository must follow [`AGENTS.md`](AGENTS.md) and pass all gates in `npm run check` before changes are considered done. Pull requests must use [`.github/pull_request_template.md`](.github/pull_request_template.md) with explicit **AI Assistance** disclosures and verification evidence.
 

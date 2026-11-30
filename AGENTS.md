@@ -21,8 +21,10 @@ Before proposing or implementing any change, you MUST read:
 | Install dependencies | `npm install` |
 | Run all quality gates | `npm run check` (doc lint + typecheck + jest) |
 | Doc governance linting | `npm run lint:docs` |
+| Fast model-based invariant tests | `npm run test:model` (`fast-check`) |
+| Headless verification CLI (agent eyes) | `npm run verify:cli -- status --snapshot` |
 | Typecheck (shell & bundle) | `npm run typecheck` |
-| Run test suite | `npm test` |
+| Run full test suite | `npm test` |
 | Run individual test | `npx jest src/shell/guardrails.test.ts` |
 | Local simulation preview | `npm run sim:dev` |
 | Validate content pack schemas | `npm run content:validate` |
