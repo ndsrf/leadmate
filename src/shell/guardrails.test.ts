@@ -40,6 +40,11 @@ describe('AI-Native Guardrails', () => {
       expect(res.status).toBe(2);
       expect(res.stderr).toContain('BLOCKED');
       expect(res.stderr).toContain('verification harness');
+
+      const toolsRes = runHook('tools/leadmate-verify/index.mjs', { ALLOW_VERIFY_EDIT: '0' });
+      expect(toolsRes.status).toBe(2);
+      expect(toolsRes.stderr).toContain('BLOCKED');
+      expect(toolsRes.stderr).toContain('verification harness');
     });
 
     it('blocks edits to src/shell/guardrails.test.ts without ALLOW_VERIFY_EDIT=1', () => {

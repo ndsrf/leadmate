@@ -67,7 +67,18 @@ describe('leadmate-verify CLI & Contract Verification', () => {
     expect(parsedMove.sim_state).not.toBeNull();
     expect(parsedMove.sim_state.distance_walked).toBeGreaterThan(0);
     expect(parsedMove.sim_state.handler).not.toBeNull();
-  }, 20000);
+
+    const joyOut = execSync(`node "${CLI_PATH}" move --direction 0.5,0.5 --seconds 0.5 --snapshot`, {
+      cwd: REPO_ROOT,
+      encoding: 'utf8',
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+    const parsedJoy = JSON.parse(joyOut);
+    expect(parsedJoy.status).toBe('ok');
+    expect(parsedJoy.command).toBe('move');
+    expect(parsedJoy.sim_state).not.toBeNull();
+    expect(parsedJoy.sim_state.distance_walked).toBeGreaterThan(0);
+  }, 25000);
 
   it('supports cue action to call cues in simulator', () => {
     const cueOut = execSync(`node "${CLI_PATH}" cue --cue lets-go --snapshot`, {
