@@ -22,9 +22,8 @@ The U shortens into a J. What do you do?
 
 ### tq3
 Where do you hold your leash hand?
-- [x] Steady, right by your waist
-- [ ] Reaching forward, following the Dog
-- [ ] Held up high, at chest level
+- [ ] Still by your waist, with the leash hanging in a U
+- [ ] Stretched out after {name}, with the leash hanging in a U
 - why: If you stretch your arm out, the U remains but your hand follows and the Dog learns to forge ahead: the U comes from proximity.
 
 ## exercises

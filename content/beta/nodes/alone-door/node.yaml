@@ -3,6 +3,14 @@ mode: minigame
 prerequisites: []
 simulation:
   minigame: alone
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-opening.png
+      - duel-outside.png
+    correct: 0
+  - {}
 exercises:
   - metric: timing
     key: node.alonedoor.exercise1

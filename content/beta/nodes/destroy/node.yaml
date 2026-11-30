@@ -3,6 +3,14 @@ mode: minigame
 prerequisites: []
 simulation:
   minigame: destroy
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-swap.png
+      - duel-sitting.png
+    correct: 0
+  - {}
 exercises:
   - metric: timing
     key: node.destroy.exercise1

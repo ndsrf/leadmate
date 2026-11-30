@@ -14,10 +14,9 @@ Remember: wait for {name} to look at you, mark it, then say "Go Sniff" and let {
 - why: The glance is a Check-in. Marking it and giving "Go Sniff" makes the smell the reward.
 
 ### tq2
-While {name} sniffs, where should the leash be?
-- [x] Slack, hanging in a U
-- [ ] Taut, so {name} cannot wander
-- [ ] Wrapped around your hand
+While {name} sniffs, how should the leash be?
+- [ ] Slack, hanging in a U
+- [ ] Taut, straight from your hand to {name}
 - why: A Slack leash lets {name} read the smell calmly and keeps the walk pleasant for both.
 
 ### tq3

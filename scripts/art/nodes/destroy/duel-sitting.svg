@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, sitting: the Person sits and waits while the Dog chews the shoe. No badges, no words -->
+  <use href="#backdrop-indoor"/>
+  <use href="#window" transform="translate(530 190) scale(1 1)"/>
+  <use href="#pouf" transform="translate(190 322) scale(1.3 1.3)"/>
+  <use href="#person-sit-lap" transform="translate(190 322) scale(1.3 1.3)"/>
+  <use href="#dog-down" transform="translate(400 322) scale(-1.3 1.3)"/>
+  <use href="#shoe" transform="translate(306 300) scale(1.5 1.5)"/>
+</svg>

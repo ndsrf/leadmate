@@ -24,10 +24,9 @@ When do you say "Leave It" on a walk?
 - why: Say it only once, as soon as the Dog sees the food and before reaching it: repeating it late does not help it succeed.
 
 ### tq3
-You say "Leave It" and the Dog turns toward you. What do you do?
-- [x] Give a treat from my hand
-- [ ] Let it take the food from the ground
-- [ ] Repeat "Leave It" to reinforce it
+You say "Leave It" and the Dog turns. How do you reward it?
+- [ ] You give a treat from your hand, and the food stays behind
+- [ ] You let it eat the food on the ground
 - why: Turning toward you earns "good" and a treat from your hand; the reward never comes from the ground.
 
 ## exercises

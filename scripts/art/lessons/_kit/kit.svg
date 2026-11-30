@@ -714,5 +714,171 @@
   <symbol id="pant" overflow="visible">
     <path d="M0 0q8 -4 14 0M2 10q8 -4 14 0" fill="none" stroke="#1E2A3A" stroke-width="3" stroke-linecap="round"/>
   </symbol>
+  <symbol id="dog-head-bark" overflow="visible">
+    <path d="M-8 -12L-2 -36L8 -13z" fill="#B9783A" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/>
+    <g transform="rotate(30 6 8)"><rect x="2" y="7" width="29" height="11" rx="5.5" fill="#F6E3C0" stroke="#1E2A3A" stroke-width="2.5"/></g>
+    <path d="M8 4L32 -1L25 24z" fill="#E8795C" stroke="#1E2A3A" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="17" fill="#E8B26A" stroke="#1E2A3A" stroke-width="2.5"/>
+    <g transform="rotate(-14 8 0)"><rect x="8" y="-9" width="28" height="14" rx="7" fill="#F6E3C0" stroke="#1E2A3A" stroke-width="2.5"/><ellipse cx="33" cy="-4" rx="4" ry="3.5" fill="#1E2A3A"/></g>
+    <circle cx="4" cy="-5" r="3.4" fill="#1E2A3A"/>
+  </symbol>
+  <symbol id="dog-head-whine" overflow="visible">
+    <circle cx="0" cy="0" r="17" fill="#E8B26A" stroke="#1E2A3A" stroke-width="2.5"/>
+    <rect x="8" y="-2" width="26" height="17" rx="8.5" fill="#F6E3C0" stroke="#1E2A3A" stroke-width="2.5"/>
+    <ellipse cx="31" cy="3" rx="4" ry="3.5" fill="#1E2A3A"/>
+    <circle cx="5" cy="-3" r="3.2" fill="#1E2A3A"/>
+    <path d="M-1 -10L10 -13" fill="none" stroke="#1E2A3A" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="22" cy="14" rx="6" ry="5" fill="#E8795C" stroke="#1E2A3A" stroke-width="2"/>
+    <path d="M-10 -12C-24 -10 -28 10 -20 18C-10 12 -6 -2 -6 -10z" fill="#B9783A" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="dog-stand" overflow="visible">
+    <ellipse cx="2" cy="1" rx="50" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#dog-leg-back" transform="translate(-26 -28) rotate(2)"/><use href="#dog-leg-back" transform="translate(22 -28) rotate(-2)"/><use href="#dog-leg" transform="translate(-18 -28) rotate(-2)"/><use href="#dog-leg" transform="translate(30 -28) rotate(2)"/><use href="#dog-tail" transform="translate(-36 -56)"/><use href="#dog-body" transform="translate(0 -44)"/><use href="#dog-head-calm" transform="translate(46 -66)"/>
+  </symbol>
+  <symbol id="dog-bark" overflow="visible">
+    <ellipse cx="2" cy="1" rx="50" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#dog-leg-back" transform="translate(-26 -28) rotate(12)"/><use href="#dog-leg-back" transform="translate(22 -28) rotate(-4)"/><use href="#dog-leg" transform="translate(-18 -28) rotate(6)"/><use href="#dog-leg" transform="translate(30 -28) rotate(-14)"/><use href="#dog-tail-up" transform="translate(-36 -56)"/><use href="#dog-body" transform="translate(0 -44)"/><use href="#dog-head-bark" transform="translate(48 -72)"/>
+  </symbol>
+  <symbol id="dog-whine" overflow="visible">
+    <ellipse cx="2" cy="1" rx="50" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#dog-leg-back" transform="translate(-26 -28) rotate(4)"/><use href="#dog-leg-back" transform="translate(22 -28) rotate(0)"/><use href="#dog-leg" transform="translate(-18 -28) rotate(0)"/><use href="#dog-leg" transform="translate(30 -28) rotate(-4)"/><use href="#dog-tail-down" transform="translate(-36 -56)"/><use href="#dog-body" transform="translate(0 -44)"/><use href="#dog-head-whine" transform="translate(46 -74) rotate(-18)"/>
+  </symbol>
+  <symbol id="dog-run" overflow="visible">
+    <ellipse cx="2" cy="1" rx="50" ry="5" fill="#1E2A3A" opacity="0.14"/><g transform="translate(0 -8)"><use href="#dog-leg-back" transform="translate(-26 -28) rotate(52)"/><use href="#dog-leg-back" transform="translate(22 -28) rotate(-42)"/><use href="#dog-leg" transform="translate(-18 -28) rotate(36)"/><use href="#dog-leg" transform="translate(30 -28) rotate(-58)"/><use href="#dog-tail-up" transform="translate(-36 -56)"/><use href="#dog-body" transform="translate(0 -44)"/><use href="#dog-head-calm" transform="translate(48 -66)"/></g>
+  </symbol>
+  <symbol id="dog-mark" overflow="visible">
+    <ellipse cx="2" cy="1" rx="50" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#dog-leg-back" transform="translate(-26 -28)"/><use href="#dog-leg-back" transform="translate(22 -28)"/><use href="#dog-leg" transform="translate(30 -28)"/><use href="#dog-tail-up" transform="translate(-36 -56)"/><use href="#dog-body" transform="translate(0 -44)"/><use href="#dog-leg" transform="translate(-22 -40) rotate(112) scale(1 1.35)"/><use href="#dog-head-calm" transform="translate(46 -66)"/>
+  </symbol>
+  <symbol id="dog-scratch" overflow="visible">
+    <ellipse cx="2" cy="1" rx="50" ry="5" fill="#1E2A3A" opacity="0.14"/><g transform="rotate(-44 -26 0)"><use href="#dog-leg-back" transform="translate(-26 -28) rotate(34)"/><use href="#dog-leg-back" transform="translate(22 -28) rotate(-52)"/><use href="#dog-leg" transform="translate(-18 -28) rotate(24)"/><use href="#dog-leg" transform="translate(30 -28) rotate(-74)"/><use href="#dog-tail-down" transform="translate(-36 -56)"/><use href="#dog-body" transform="translate(0 -44)"/><use href="#dog-head-whine" transform="translate(46 -68) rotate(14)"/></g>
+  </symbol>
+  <symbol id="person-idle" overflow="visible">
+    <ellipse cx="0" cy="1" rx="30" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-9 -80) rotate(3)"/><use href="#person-leg" transform="translate(9 -80) rotate(-3)"/><use href="#person-top" transform="translate(0 -76)"/><use href="#person-arm" transform="translate(0 -130) rotate(-3)"/>
+  </symbol>
+  <symbol id="person-bend" overflow="visible">
+    <ellipse cx="0" cy="1" rx="34" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-9 -80) rotate(3)"/><use href="#person-leg" transform="translate(9 -80) rotate(-3)"/><g transform="rotate(28 0 -76)"><use href="#person-top" transform="translate(0 -76)"/></g><use href="#person-arm" transform="translate(28 -122) rotate(-40) scale(1 1.1)"/>
+  </symbol>
+  <symbol id="person-hold" overflow="visible">
+    <ellipse cx="0" cy="1" rx="30" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-9 -80) rotate(3)"/><use href="#person-leg" transform="translate(9 -80) rotate(-3)"/><use href="#person-top" transform="translate(0 -76)"/><use href="#person-arm" transform="translate(0 -130) rotate(-4) scale(1 0.56)"/><use href="#person-forearm" transform="translate(4 -104) rotate(-100)"/>
+  </symbol>
+  <symbol id="person-reach" overflow="visible">
+    <ellipse cx="0" cy="1" rx="40" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-4 -78) rotate(26)"/><use href="#person-leg" transform="translate(4 -78) rotate(-24)"/><g transform="rotate(12 0 -76)"><use href="#person-top" transform="translate(0 -76)"/></g><use href="#person-arm" transform="translate(15 -128) rotate(-82) scale(1 1.15)"/>
+  </symbol>
+  <symbol id="person-reach-up" overflow="visible">
+    <ellipse cx="0" cy="1" rx="30" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-9 -80) rotate(3)"/><use href="#person-leg" transform="translate(9 -80) rotate(-3)"/><use href="#person-top" transform="translate(0 -76)"/><use href="#person-arm" transform="translate(4 -130) rotate(-130)"/>
+  </symbol>
+  <symbol id="person-chase" overflow="visible">
+    <ellipse cx="0" cy="1" rx="40" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-2 -78) rotate(40)"/><use href="#person-leg" transform="translate(2 -78) rotate(-34)"/><g transform="rotate(20 0 -76)"><use href="#person-top" transform="translate(0 -76)"/></g><use href="#person-arm" transform="translate(23 -124) rotate(-82) scale(1 1.15)"/>
+  </symbol>
+  <symbol id="person-walk-waist" overflow="visible">
+    <ellipse cx="0" cy="1" rx="34" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-2 -80) rotate(16)"/><use href="#person-leg" transform="translate(2 -80) rotate(-16)"/><use href="#person-top" transform="translate(0 -76)"/><use href="#person-arm" transform="translate(2 -130) scale(1 0.5)"/><use href="#person-forearm" transform="translate(4 -106) rotate(-74)"/>
+  </symbol>
+  <symbol id="person-walk-reach" overflow="visible">
+    <ellipse cx="0" cy="1" rx="34" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-2 -80) rotate(16)"/><use href="#person-leg" transform="translate(2 -80) rotate(-16)"/><use href="#person-top" transform="translate(0 -76)"/><use href="#person-arm" transform="translate(4 -130) rotate(-84) scale(1 1.15)"/>
+  </symbol>
+  <symbol id="person-kneel" overflow="visible">
+    <ellipse cx="-10" cy="1" rx="50" ry="5" fill="#1E2A3A" opacity="0.14"/>
+    <rect x="-66" y="-14" width="46" height="14" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/>
+    <ellipse cx="-64" cy="-4" rx="7" ry="6" fill="#1E2A3A"/>
+    <rect x="-7" y="0" width="14" height="40" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5" transform="translate(-2 -38) rotate(32)"/>
+    <rect x="26" y="-44" width="14" height="44" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/>
+    <ellipse cx="38" cy="0" rx="11" ry="5" fill="#1E2A3A"/>
+    <rect x="-6" y="-48" width="46" height="14" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/>
+    <use href="#person-top" transform="translate(-2 -40) rotate(14)"/><use href="#person-arm" transform="translate(8 -100) rotate(-42) scale(1 1.14)"/>
+  </symbol>
+  <symbol id="person-crouch-pet" overflow="visible">
+    <ellipse cx="-10" cy="1" rx="50" ry="5" fill="#1E2A3A" opacity="0.14"/>
+    <rect x="-66" y="-14" width="46" height="14" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/>
+    <ellipse cx="-64" cy="-4" rx="7" ry="6" fill="#1E2A3A"/>
+    <rect x="-7" y="0" width="14" height="40" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5" transform="translate(-2 -38) rotate(32)"/>
+    <rect x="26" y="-44" width="14" height="44" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/>
+    <ellipse cx="38" cy="0" rx="11" ry="5" fill="#1E2A3A"/>
+    <rect x="-6" y="-48" width="46" height="14" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/>
+    <use href="#person-top" transform="translate(-2 -40) rotate(14)"/><use href="#person-arm" transform="translate(8 -100) rotate(-70) scale(1 1.36)"/>
+  </symbol>
+  <symbol id="person-sit-lap" overflow="visible">
+    <rect x="30" y="-64" width="14" height="64" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/><ellipse cx="42" cy="0" rx="11" ry="5" fill="#1E2A3A"/><rect x="-10" y="-76" width="56" height="16" rx="8" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/><use href="#person-top" transform="translate(-4 -68)"/><use href="#person-arm" transform="translate(-4 -124) rotate(-6) scale(1 0.6)"/><use href="#person-forearm" transform="translate(-1 -96) rotate(-58)"/>
+  </symbol>
+  <symbol id="person-sit-pet-arm" overflow="visible">
+    <use href="#person-arm" transform="translate(19 -119) rotate(-60) scale(1 1.32)"/>
+  </symbol>
+  <symbol id="person-sit-pet" overflow="visible">
+    <rect x="30" y="-64" width="14" height="64" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/><ellipse cx="42" cy="0" rx="11" ry="5" fill="#1E2A3A"/><rect x="-10" y="-76" width="56" height="16" rx="8" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/><g transform="rotate(25 -4 -70)"><use href="#person-top" transform="translate(-4 -68)"/></g><use href="#person-sit-pet-arm"/>
+  </symbol>
+  <symbol id="pouf" overflow="visible">
+    <ellipse cx="0" cy="1" rx="46" ry="5" fill="#1E2A3A" opacity="0.14"/><rect x="-40" y="-62" width="76" height="62" rx="18" fill="#6FAF73" stroke="#1E2A3A" stroke-width="2.5"/><path d="M-40 -36H36" stroke="#4C9A63" stroke-width="5"/>
+  </symbol>
+  <symbol id="visitor" overflow="visible">
+    <ellipse cx="0" cy="1" rx="30" ry="5" fill="#1E2A3A" opacity="0.14"/><use href="#person-leg" transform="translate(-9 -80) rotate(3)"/><use href="#person-leg" transform="translate(9 -80) rotate(-3)"/><rect x="-22" y="-142" width="44" height="70" rx="18" fill="#4F46E5" stroke="#1E2A3A" stroke-width="2.5"/><circle cx="2" cy="-160" r="17" fill="#F0D4A8" stroke="#1E2A3A" stroke-width="2.5"/><path d="M-16 -158C-24 -184 22 -190 20 -166C10 -174 -4 -168 -8 -150z" fill="#40495E" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/><circle cx="10" cy="-160" r="2.4" fill="#1E2A3A"/><g transform="translate(4 -130) rotate(-12)"><rect x="-6.5" y="-4" width="13" height="52" rx="6.5" fill="#4F46E5" stroke="#1E2A3A" stroke-width="2.5"/><circle cx="0" cy="50" r="7" fill="#F0D4A8" stroke="#1E2A3A" stroke-width="2.5"/></g>
+  </symbol>
+  <symbol id="scooter-rider" overflow="visible">
+    <use href="#scooter"/><g transform="translate(-14 -22)"><use href="#person-leg" transform="translate(-4 -62) scale(1 0.74) rotate(8)"/><use href="#person-leg" transform="translate(6 -62) scale(1 0.74) rotate(-8)"/><g transform="translate(0 18)"><rect x="-22" y="-142" width="44" height="70" rx="18" fill="#4F46E5" stroke="#1E2A3A" stroke-width="2.5"/><circle cx="2" cy="-160" r="17" fill="#F0D4A8" stroke="#1E2A3A" stroke-width="2.5"/><path d="M-16 -158C-24 -184 22 -190 20 -166C10 -174 -4 -168 -8 -150z" fill="#40495E" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/><circle cx="10" cy="-160" r="2.4" fill="#1E2A3A"/><g transform="translate(4 -130) rotate(-46) scale(1 1.04)"><rect x="-6.5" y="-4" width="13" height="52" rx="6.5" fill="#4F46E5" stroke="#1E2A3A" stroke-width="2.5"/><circle cx="0" cy="50" r="7" fill="#F0D4A8" stroke="#1E2A3A" stroke-width="2.5"/></g></g></g>
+  </symbol>
+  <symbol id="bike-rider" overflow="visible">
+    <use href="#bike"/><g transform="translate(-12 -84)"><rect x="-2" y="-8" width="40" height="15" rx="7.5" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5" transform="rotate(38)"/><rect x="26" y="18" width="14" height="48" rx="7" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5" transform="rotate(12 33 22)"/><g transform="translate(0 74) rotate(38 0 -76)"><rect x="-22" y="-142" width="44" height="70" rx="18" fill="#4F46E5" stroke="#1E2A3A" stroke-width="2.5"/><circle cx="2" cy="-160" r="17" fill="#F0D4A8" stroke="#1E2A3A" stroke-width="2.5"/><path d="M-16 -158C-24 -184 22 -190 20 -166C10 -174 -4 -168 -8 -150z" fill="#40495E" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/><circle cx="10" cy="-160" r="2.4" fill="#1E2A3A"/></g><g transform="translate(27 -50) rotate(-60) scale(1 0.94)"><rect x="-6.5" y="-4" width="13" height="52" rx="6.5" fill="#4F46E5" stroke="#1E2A3A" stroke-width="2.5"/><circle cx="0" cy="50" r="7" fill="#F0D4A8" stroke="#1E2A3A" stroke-width="2.5"/></g></g>
+  </symbol>
+  <symbol id="handful" overflow="visible">
+    <circle cx="-11" cy="3" r="6.5" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/><circle cx="0" cy="5" r="6.5" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/><circle cx="11" cy="3" r="6.5" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/><circle cx="-6" cy="-6" r="6.5" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/><circle cx="6" cy="-6" r="6.5" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/><circle cx="0" cy="-15" r="6.5" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/>
+  </symbol>
+  <symbol id="sock" overflow="visible">
+    <path d="M-8 -24H8V-6C8 -2 12 0 18 2C28 6 24 18 12 16C0 14 -8 8 -8 -4z" fill="#4F46E5" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/><path d="M-8 -16H8" stroke="#FFFBF1" stroke-width="5"/>
+  </symbol>
+  <symbol id="shoe" overflow="visible">
+    <path d="M-28 6V-12C-20 -18 -12 -16 -8 -10C0 -2 14 -6 22 -2C30 2 30 8 28 10H-28z" fill="#7A4A2B" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/><path d="M-28 10H28" stroke="#1E2A3A" stroke-width="5" stroke-linecap="round"/><path d="M-4 -8l-5 7M4 -6l-5 7" stroke="#FFFBF1" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="drool" overflow="visible">
+    <path d="M0 0C-5 8 -6 14 0 14C6 14 5 8 0 0zM9 18C5 24 4 29 9 29C14 29 13 24 9 18zM-3 34C-6 39 -7 43 -3 43C1 43 0 39 -3 34z" fill="#CFE6EE" stroke="#1E2A3A" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="scratches" overflow="visible">
+    <path d="M0 0l-8 34M12 2l-8 34M24 6l-8 34" fill="none" stroke="#FFFBF1" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="window" overflow="visible">
+    <rect x="-85" y="-150" width="170" height="150" rx="4" fill="#CFE6EE" stroke="#1E2A3A" stroke-width="3.5"/><path d="M0 -150V0M-85 -75H85" stroke="#1E2A3A" stroke-width="3"/><rect x="-95" y="-4" width="190" height="14" rx="4" fill="#FFFBF1" stroke="#1E2A3A" stroke-width="2.5"/>
+  </symbol>
+  <symbol id="curtain" overflow="visible">
+    <path d="M-30 0H30C24 30 36 60 28 90C36 120 24 150 30 180C20 172 10 186 0 178C-10 186 -20 172 -30 180C-24 150 -36 120 -28 90C-36 60 -24 30 -30 0z" fill="#E8795C" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/><path d="M-10 6C-16 60 -4 120 -10 172M12 6C6 60 18 120 12 172" fill="none" stroke="#1E2A3A" stroke-width="2"/>
+  </symbol>
+  <symbol id="leash-folds" overflow="visible">
+    <path d="M0 0C-22 10 -24 46 -8 46C6 46 6 16 0 0" fill="none" stroke="#1E2A3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0C-22 10 -24 46 -8 46C6 46 6 16 0 0" fill="none" stroke="#6FAF73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0C-10 16 -8 58 8 56C22 54 14 18 0 0" fill="none" stroke="#1E2A3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0C-10 16 -8 58 8 56C22 54 14 18 0 0" fill="none" stroke="#6FAF73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="8" fill="#F0D4A8" stroke="#1E2A3A" stroke-width="2.5"/>
+  </symbol>
+  <symbol id="leash-coils" overflow="visible">
+    <circle cx="0" cy="0" r="15" fill="#F0D4A8" stroke="#1E2A3A" stroke-width="2.5"/><path d="M-12 -16C-6 -9 -6 9 -12 16" fill="none" stroke="#1E2A3A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -16C-6 -9 -6 9 -12 16" fill="none" stroke="#6FAF73" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-3 -16C3 -9 3 9 -3 16" fill="none" stroke="#1E2A3A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-3 -16C3 -9 3 9 -3 16" fill="none" stroke="#6FAF73" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 -16C12 -9 12 9 6 16" fill="none" stroke="#1E2A3A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 -16C12 -9 12 9 6 16" fill="none" stroke="#6FAF73" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="door-side" overflow="visible">
+    <rect x="-11" y="-188" width="22" height="188" rx="3" fill="#B5533C" stroke="#1E2A3A" stroke-width="2.5"/><circle cx="-15" cy="-90" r="6" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/><circle cx="15" cy="-90" r="6" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/>
+  </symbol>
+  <symbol id="door-side-open" overflow="visible">
+    <path d="M0 -188L62 -175V13L0 0z" fill="#B5533C" stroke="#1E2A3A" stroke-width="2.5" stroke-linejoin="round"/><path d="M12 -164L50 -156V-124L12 -130z" fill="none" stroke="#1E2A3A" stroke-width="2"/><circle cx="52" cy="-109" r="6" fill="#F2B84B" stroke="#1E2A3A" stroke-width="2"/>
+  </symbol>
+  <symbol id="house-cut" overflow="visible">
+    <rect x="0" y="0" width="360" height="360" fill="#FBE3AE"/><rect x="360" y="0" width="280" height="360" fill="#CFE6EE"/><path d="M-4 292H644V364H-4z" fill="#D8CFB8" stroke="#1E2A3A" stroke-width="3"/><rect x="344" y="-4" width="32" height="100" fill="#8D99AE" stroke="#1E2A3A" stroke-width="3"/>
+  </symbol>
+  <symbol id="street-front" overflow="visible">
+    <use href="#sky"/><path d="M-4 -4H644V292H-4z" fill="#EDE3CC"/><path d="M40 40H170V190H40zM470 40H600V190H470z" fill="#CFE6EE" stroke="#1E2A3A" stroke-width="3.5"/><path d="M105 40V190M40 115H170M535 40V190M470 115H600" stroke="#1E2A3A" stroke-width="3"/><use href="#ground-street"/>
+  </symbol>
+  <symbol id="ground-lawn" overflow="visible">
+    <path d="M0 234C120 222 240 240 360 230S560 222 640 232V360H0z" fill="#6FAF73" stroke="#1E2A3A" stroke-width="3.5"/><path d="M-4 308C160 302 480 302 644 308V352C480 346 160 346 -4 352z" fill="#EDE3CC" stroke="#1E2A3A" stroke-width="3.5"/><path d="M60 322h10M190 338h8M300 320h12M420 340h9M540 324h10" stroke="#D8CFB8" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="top-verges" overflow="visible">
+    <use href="#top-ground"/><path d="M-4 -4H644V50H-4zM-4 310H644V364H-4z" fill="#6FAF73" stroke="#1E2A3A" stroke-width="3.5"/>
+  </symbol>
+  <symbol id="top-kerbs" overflow="visible">
+    <use href="#top-ground"/><path d="M-4 -4H644V30H-4zM-4 330H644V364H-4z" fill="#8D99AE" stroke="#1E2A3A" stroke-width="3.5"/>
+  </symbol>
+  <symbol id="top-block" overflow="visible">
+    <use href="#top-ground"/><path d="M520 -4H644V364H-4V330H520z" fill="#8D99AE" stroke="#1E2A3A" stroke-width="3.5"/><path d="M-4 -4H330V168H-4z" fill="#B5533C" stroke="#1E2A3A" stroke-width="4"/><path d="M18 18H308V146H18z" fill="none" stroke="#1E2A3A" stroke-width="3"/><path d="M18 82H308" stroke="#1E2A3A" stroke-width="3"/>
+  </symbol>
+  <symbol id="mark-drops" overflow="visible">
+    <path d="M0 0q8 6 11 15M5 20q5 6 6 13" fill="none" stroke="#F2B84B" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="top-street" overflow="visible">
+    <rect x="0" y="0" width="640" height="360" fill="#EDE3CC"/><rect x="-4" y="-4" width="648" height="176" fill="#8D99AE"/><path d="M20 62H620" stroke="#FFFBF1" stroke-width="7" stroke-dasharray="40 30" stroke-linecap="round"/><path d="M-4 172H644" stroke="#1E2A3A" stroke-width="3.5"/><path d="M-4 184H644" stroke="#D8CFB8" stroke-width="12"/><path d="M80 192V360M200 192V360M320 192V360M440 192V360M560 192V360M0 276H640" stroke="#D8CFB8" stroke-width="3"/>
+  </symbol>
+  <symbol id="top-parked-car" overflow="visible">
+    <rect x="-40" y="-31" width="20" height="10" rx="4" fill="#1E2A3A"/><rect x="30" y="-31" width="20" height="10" rx="4" fill="#1E2A3A"/><rect x="-40" y="21" width="20" height="10" rx="4" fill="#1E2A3A"/><rect x="30" y="21" width="20" height="10" rx="4" fill="#1E2A3A"/><path d="M-26 -27l-4 -9M-26 27l-4 9" stroke="#1E2A3A" stroke-width="5" stroke-linecap="round"/><rect x="-62" y="-27" width="124" height="54" rx="17" fill="#8D99AE" stroke="#1E2A3A" stroke-width="2.5"/><path d="M-30 -21L-14 -17V17L-30 21zM38 -21L26 -17V17L38 21z" fill="#CFE6EE" stroke="#1E2A3A" stroke-width="2" stroke-linejoin="round"/><rect x="-14" y="-19" width="40" height="38" rx="7" fill="#EDE3CC" stroke="#1E2A3A" stroke-width="2"/>
+  </symbol>
+  <symbol id="top-skater" overflow="visible">
+    <rect x="-36" y="-14" width="10" height="7" rx="3" fill="#1E2A3A"/><rect x="26" y="-14" width="10" height="7" rx="3" fill="#1E2A3A"/><rect x="-36" y="7" width="10" height="7" rx="3" fill="#1E2A3A"/><rect x="26" y="7" width="10" height="7" rx="3" fill="#1E2A3A"/><rect x="-46" y="-10" width="92" height="20" rx="10" fill="#C8683F" stroke="#1E2A3A" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="17" ry="13" fill="#4F46E5" stroke="#1E2A3A" stroke-width="2.5"/><circle cx="3" cy="0" r="10" fill="#40495E" stroke="#1E2A3A" stroke-width="2.5"/>
+  </symbol>
+  <symbol id="top-lamp" overflow="visible">
+    <g transform="rotate(-18)"><path d="M0 0H36" fill="none" stroke="#1E2A3A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0H36" fill="none" stroke="#4A5578" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="32" y="-13" width="30" height="26" rx="10" fill="#FBE3AE" stroke="#1E2A3A" stroke-width="2.5"/></g><circle cx="0" cy="0" r="13" fill="#4A5578" stroke="#1E2A3A" stroke-width="2.5"/>
+  </symbol>
 </defs>
 </svg>

@@ -14,10 +14,9 @@ Recuerda: lo que no está a su alcance no se destroza. Guarda lo prohibido, deja
 - why: Morder es una necesidad del perro: no destroza por maldad ni por fastidiar.
 
 ### tq2
-Ves que muerde un zapato. ¿Qué haces?
-- [x] Le cambio el zapato por un masticable
-- [ ] Le riño para que lo suelte
-- [ ] Espero a que se canse
+Muerde un zapato. ¿Qué haces?
+- [ ] Le ofreces un masticable y retiras el zapato
+- [ ] Te quedas en tu asiento mientras muerde el zapato
 - why: Un masticable a cambio, con calma, le enseña qué sí puede morder; reñir no.
 
 ### tq3

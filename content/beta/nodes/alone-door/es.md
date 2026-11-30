@@ -14,10 +14,9 @@ Recuerda: si solo protesta, espera; si hay pánico o se cumple el tiempo, abre l
 - why: Si solo protesta, abrir le enseña que llorar abre la puerta; espera, con un límite de tiempo.
 
 ### tq2
-{name} babea, araña la puerta y no quiere la golosina. ¿Qué haces?
-- [x] Abro la puerta y vuelvo a un paso más fácil
-- [ ] Espero a que se canse
-- [ ] Cierro más fuerte la puerta
+{name} babea y araña la puerta. ¿Qué haces?
+- [ ] Abres la puerta
+- [ ] Esperas fuera, con la puerta cerrada
 - why: Eso es pánico, no frustración: abre ya y para el entrenamiento si se repite, y consulta con un profesional.
 
 ### tq3

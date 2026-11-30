@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, same turn: a route that takes the same left turn again and again. No badges, no words -->
+  <use href="#top-grass"/>
+  <use href="#top-tree" transform="translate(66 62) scale(1.3 1.3)"/>
+  <use href="#top-tree" transform="translate(588 306) scale(1.3 1.3)"/>
+  <use href="#top-tree" transform="translate(590 52) scale(1.0 1.0)"/>
+  <path d="M64 304Q90 326 112 292" fill="none" stroke="#1E2A3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 304Q90 326 112 292" fill="none" stroke="#6FAF73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#top-dog" transform="translate(126 280) scale(1.4 1.4)"/>
+  <use href="#top-person" transform="translate(60 280) scale(1.4 1.4)"/>
+  <path d="M176 280H500V70H200V210H410V140H330" fill="none" stroke="#1E2A3A" stroke-width="9" stroke-dasharray="18 13" stroke-linecap="round" stroke-linejoin="round"/><path d="M350 120L316 140L350 160z" fill="#1E2A3A"/>
+</svg>

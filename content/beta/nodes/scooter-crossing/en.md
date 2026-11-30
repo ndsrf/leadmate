@@ -14,10 +14,9 @@ When do you step behind the parked car?
 - why: Fixation is the first sign: if you act before, the car breaks that gaze and tension does not escalate.
 
 ### tq2
-A fast scooter is coming. What Visual Shield do you use?
-- [x] The nearest parked car
-- [ ] A doorway at the end of the street
-- [ ] The lamp post right next to you
+A fast scooter is coming. What do you do?
+- [ ] You step behind the parked car with {name}
+- [ ] You stay beside the lamp post with {name}
 - why: With a fast-moving Distractor like a scooter, use the closest Visual Shield that truly blocks line of sight.
 
 ### tq3

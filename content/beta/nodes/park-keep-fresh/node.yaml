@@ -376,7 +376,11 @@ simulation:
           chain: 30
     scentWalk: {}
 checkpoint:
-  - {}
+  - kind: duel
+    images:
+      - duel-varied.png
+      - duel-same-turn.png
+    correct: 0
   - {}
   - {}
 exercises:

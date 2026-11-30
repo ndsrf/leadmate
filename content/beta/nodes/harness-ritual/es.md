@@ -24,10 +24,9 @@ Deja de saltar y se pone a olfatear. ¿Qué haces?
 - why: Si se distrae, di su nombre una vez, en voz suave, para que vuelva a mirarte; el arnés llega cuando está quieto y atento.
 
 ### tq3
-Acercas el arnés y vuelve a saltar. ¿Qué haces?
-- [x] Lo llevo a mi pecho y espero sin moverme
-- [ ] Se lo pongo rápido, ya que está cerca
-- [ ] Le repito «quieto» hasta que se pare
+Acercas el arnés y salta. ¿Qué haces?
+- [ ] Sostienes el arnés junto al pecho y esperas sin moverte
+- [ ] Bajas el arnés hacia {name} mientras salta
 - why: Si salta, el arnés vuelve a tu pecho y esperas sin moverte: mientras salta, no pasa nada.
 
 ## exercises

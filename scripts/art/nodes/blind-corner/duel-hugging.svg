@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, hugging the wall: the pair cuts close along the wall, the Dog ahead. No badges, no words -->
+  <use href="#top-block"/>
+  <use href="#top-bike" transform="translate(386 46) rotate(90) scale(2)"/>
+  <path d="M364 202Q368 194 366 150" fill="none" stroke="#1E2A3A" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round"/><path d="M350 156L366 126L382 156z" fill="#1E2A3A"/>
+  <path d="M156 226Q222 262 278 218" fill="none" stroke="#1E2A3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M156 226Q222 262 278 218" fill="none" stroke="#6FAF73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#top-dog" transform="translate(304 204) scale(1.6 1.6)"/>
+  <use href="#top-person" transform="translate(150 204) scale(1.6 1.6)"/>
+</svg>

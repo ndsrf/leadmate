@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, hand forward: the arm stretches after the Dog, the leash hanging in a U. No badges, no words -->
+  <use href="#backdrop"/>
+  <use href="#tree" transform="translate(70 286) scale(0.9 0.9)"/>
+  <use href="#ground-park"/>
+  <use href="#bush" transform="translate(592 284) scale(0.8 0.8)"/>
+  <use href="#tuft" transform="translate(350 280) scale(1 1)"/>
+  <use href="#dog-walk-calm" transform="translate(390 322) scale(1.25 1.25)"/>
+  <use href="#person-walk-reach" transform="translate(150 322) scale(1.25 1.25)"/>
+  <path d="M226 167C250 306 366 316 407 240" fill="none" stroke="#1E2A3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M226 167C250 306 366 316 407 240" fill="none" stroke="#6FAF73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="407" cy="240" r="3.5" fill="#1E2A3A"/>
+</svg>

@@ -7,10 +7,9 @@ Remember: remove the cause of barking, wait without adding noise, and reward sil
 
 ## checkpoint
 ### tq1
-What do you do if your Dog barks at the window?
-- [x] Remove the cause: close the curtain
-- [ ] Yell "quiet" louder
-- [ ] Give a treat so it stops
+The Dog barks at the window. What do you do?
+- [ ] You draw the curtain to block its view
+- [ ] You give it a treat while it barks at the window
 - why: What reduces barking is removing the cause, not adding noise or rewarding the bark.
 
 ### tq2

@@ -14,10 +14,9 @@ What is your Dog's reactivity threshold?
 - why: The threshold is the distance point from a Distractor beyond which the Dog can no longer think and only reacts.
 
 ### tq2
-You see a dog and there is no Visual Shield nearby. What do you do?
-- [x] Walk on its side using Handler Shielding to block its view
-- [ ] Stop so it gets used to looking at it
-- [ ] Walk straight and fast to pass as quickly as possible
+With no Visual Shield, how do you pass another dog?
+- [ ] You walk between {name} and the other dog
+- [ ] {name} walks on the side next to the other dog
 - why: If there is no Visual Shield, use Handler Shielding: walk between the Dog and the Distractor so your body blocks its view.
 
 ### tq3

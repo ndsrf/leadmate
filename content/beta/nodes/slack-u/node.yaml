@@ -284,6 +284,14 @@ simulation:
       smoothing: 3
     endCondition:
       kind: reach-waypoint
+checkpoint:
+  - {}
+  - {}
+  - kind: duel
+    images:
+      - duel-hand-waist.png
+      - duel-hand-forward.png
+    correct: 0
 exercises:
   - metric: tension
     key: node.u.exercise1

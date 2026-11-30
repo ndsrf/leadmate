@@ -21,10 +21,9 @@ Recuerda: frena unos pasos antes de la esquina, recógelo a tu lado y dobla por 
 - why: En la misma esquina ya es tarde: frenar tres o cuatro pasos antes le da tiempo a llegar a tu lado.
 
 ### tq3
-¿Cómo doblas una esquina ciega con tu perro?
-- [x] Por la parte ancha, con él a tu lado
-- [ ] Pegado a la pared, con él a tu lado
-- [ ] Por la parte ancha, con él delante
+¿Cómo doblas la esquina ciega?
+- [ ] Por la parte ancha de la acera, con {name} a tu lado
+- [ ] Junto a la pared, con {name} por delante
 - why: Por la parte ancha y a tu lado ves la otra calle antes que él, y lo que venga te encuentra a unos metros.
 
 ## exercises

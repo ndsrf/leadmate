@@ -7,10 +7,9 @@ Remember: when the leash goes Taut, stop like a Poste until it returns to Slack.
 
 ## checkpoint
 ### tq1
-What does your Dog learn if you keep moving forward while it pulls?
-- [x] That pulling gets it where it wants to go
-- [ ] That it should walk by your side
-- [ ] That pulling achieves nothing
+The leash goes Taut. What do you do?
+- [ ] You stop, feet planted, with your hand at your waist
+- [ ] You step after {name} with your arm stretched out
 - why: Every step you take with a Taut leash rewards the pull: pulling brings it closer to what it wants.
 
 ### tq2

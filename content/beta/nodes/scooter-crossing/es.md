@@ -14,10 +14,9 @@ Recuerda: si viene un patinete, ponte detrás del coche aparcado más cercano an
 - why: Quedarse mirando es la primera señal: si actúas antes, el coche corta esa mirada y la tensión no sube.
 
 ### tq2
-Viene un patinete rápido. ¿Qué escudo usas?
-- [x] El coche aparcado más cercano
-- [ ] Un portal al final de la calle
-- [ ] La farola que tienes justo al lado
+Viene un patinete rápido. ¿Qué haces?
+- [ ] Te pones con {name} detrás del coche aparcado
+- [ ] Te quedas con {name} junto a la farola
 - why: Con algo rápido, como un patinete, usa el escudo más cercano que tape de verdad su vista.
 
 ### tq3

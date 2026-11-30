@@ -206,7 +206,17 @@ Each trail Node asks three questions on the theory Lesson just before it, keys
 
 ### Image Duel questions
 
-In addition to text questions, a Checkpoint can include an **Image Duel**: two stacked wordless pictures where the user taps the better handling. The screen shuffles top/bottom order on presentation and displays check/cross badges and explanation only after answering.
+An **Image Duel** is a Checkpoint question with two stacked wordless pictures, where the user taps the better handling. The screen shuffles top/bottom order on presentation and displays check/cross badges and explanation only after answering.
+
+#### Rules
+
+- **One per Checkpoint**: every Node Checkpoint, trail or Home Stretch, holds exactly one Image Duel among its three questions; the other two are text questions. The onboarding introductory Node holds none. The duel replaces a text question, so the three still test three different points, and it tests a point the Node teaches (in its theory Lesson or its exercise).
+- **The Handler's choice**: a duel always judges what the Handler does, including when to act. The two pictures may differ only in what the Dog is doing at that moment; then the prompt asks when to act, never which Dog is better off.
+- **Ordinary mistakes only**: the poorer picture is a common, well-meant mistake. Neither picture ever shows yanking, shouting, scolding or physical force.
+- **Descriptions**: say what each picture shows without judging it. The better one must read as the answer to the prompt, because the Debrief shows it, with the prompt and the `why`, after a miss.
+- **Own wording**: a Node that words a text question per age band (`calm-hands` `tq1`) keeps its duel at another index.
+- **One difference**: both pictures share backdrop, framing and props; only what the prompt asks about changes. No clock, heart, star or attention mark on one side only. Draw positions (shields, corners, walking paths) top-down with the `top-*` pieces.
+- **Legible at 280 pt wide**: review both pictures at that width before calling them done.
 
 #### Schema
 

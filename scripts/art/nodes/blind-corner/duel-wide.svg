@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, wide side: the pair rounds the corner by the kerb, the Dog beside the Person. No badges, no words -->
+  <use href="#top-block"/>
+  <use href="#top-bike" transform="translate(386 46) rotate(90) scale(2)"/>
+  <path d="M300 272C394 270 458 232 466 158" fill="none" stroke="#1E2A3A" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round"/><path d="M450 166L468 136L484 168z" fill="#1E2A3A"/>
+  <path d="M184 312Q226 316 236 256" fill="none" stroke="#1E2A3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M184 312Q226 316 236 256" fill="none" stroke="#6FAF73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#top-dog" transform="translate(228 248) scale(1.6 1.6)"/>
+  <use href="#top-person" transform="translate(182 292) scale(1.6 1.6)"/>
+</svg>

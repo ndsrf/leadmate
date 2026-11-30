@@ -7,10 +7,9 @@ Recuerda: quita el motivo del ladrido, espera sin añadir ruido y premia el sile
 
 ## checkpoint
 ### tq1
-¿Qué haces si ladra a la ventana?
-- [x] Quito el motivo: cierro la cortina
-- [ ] Le grito «calla» más fuerte
-- [ ] Le doy una golosina para que pare
+Ladra a la ventana. ¿Qué haces?
+- [ ] Cierras la cortina para taparle la vista
+- [ ] Le das una golosina mientras ladra a la ventana
 - why: Lo que baja el ladrido es quitar el motivo, no sumar ruido ni pagar el ladrido.
 
 ### tq2

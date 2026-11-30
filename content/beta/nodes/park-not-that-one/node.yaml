@@ -397,7 +397,11 @@ simulation:
     jackpotBudget: 3
 checkpoint:
   - {}
-  - {}
+  - kind: duel
+    images:
+      - duel-from-food.png
+      - duel-empty-path.png
+    correct: 0
   - {}
 exercises:
   - metric: tension

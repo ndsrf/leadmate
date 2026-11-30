@@ -7,8 +7,10 @@ import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 export const ROOT = join(here, '../../../..');
 export const KIT = join(here, 'kit.svg');
-/** The most all Lesson pictures together may weigh. */
-export const BUDGET = 8 * 1024 * 1024; // raised from 7 MB on 2026-11-22 for World 7 (14 Lesson pictures and 6 Duel pictures, +0.87 MB); earlier: 6 MB -> 7 MB for World 6 release 2
+/** The most all bundled pictures (Lesson art and Node media) together may weigh. */
+// raised to 12 MB on 2026-11-28: one Image Duel per Node Checkpoint adds 50 pictures, about +3.4 MB (about 11.2 MB in all).
+// Earlier: 8 MB, raised from 7 MB on 2026-11-22 for World 7 (14 Lesson pictures and 6 Duel pictures, +0.87 MB); and from 6 MB for World 6 release 2.
+export const BUDGET = 12 * 1024 * 1024;
 
 /** Every colour of the design system: each hex value anywhere in tokens.json, upper case, 6 digits. */
 export function palette() {

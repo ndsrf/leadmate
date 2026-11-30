@@ -14,10 +14,9 @@ Why do you position yourself between your Dog and the approaching dog?
 - why: Handler Shielding blocks direct Fixation and gives your Dog space and calm before reactivity escalates.
 
 ### tq2
-How should you shorten the leash length on a narrow sidewalk?
-- [x] By using Leash Gathering gently, maintaining a relaxed Slack curve
-- [ ] By giving a sharp yank backward
-- [ ] By wrapping it around your hand until it is completely rigid
+How do you shorten the leash on a narrow sidewalk?
+- [ ] You use gentle Leash Gathering, in a Slack curve, with {name} close
+- [ ] You wrap the leash round your hand and hold it rigid, with {name} close
 - why: Leash Gathering gently keeps the leash functional without transmitting a Rigid Pull that alerts the Dog.
 
 ### tq3

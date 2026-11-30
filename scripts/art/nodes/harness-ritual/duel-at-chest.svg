@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, harness at the chest: the Person holds the harness to the chest and waits while the Dog jumps. No badges, no words -->
+  <use href="#backdrop-indoor"/>
+  <use href="#door" transform="translate(104 296) scale(1.3 1.3)"/>
+  <use href="#person-hold" transform="translate(230 322) scale(1.3 1.3)"/>
+  <use href="#dog-jump" transform="translate(398 322) scale(-1.3 1.3)"/>
+  <use href="#harness" transform="translate(274 190) scale(1.7 1.7)"/>
+</svg>

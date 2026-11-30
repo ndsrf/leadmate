@@ -181,6 +181,14 @@ simulation:
       smoothing: 3
     endCondition:
       kind: reach-waypoint
+checkpoint:
+  - {}
+  - {}
+  - kind: duel
+    images:
+      - duel-lying.png
+      - duel-whining.png
+    correct: 0
 exercises:
   - metric: timing
     key: node.doorbell.exercise1

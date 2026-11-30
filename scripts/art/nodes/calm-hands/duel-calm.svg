@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, calm: the Person gives a treat while the Dog sits calmly by the hand. No badges, no words -->
+  <use href="#backdrop-indoor"/>
+  <use href="#window" transform="translate(520 190) scale(1 1)"/>
+  <use href="#person-crouch" transform="translate(214 322) scale(1.35 1.35)"/>
+  <use href="#dog-sit" transform="translate(376 322) scale(-1.35 1.35)"/>
+</svg>

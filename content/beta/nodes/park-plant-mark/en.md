@@ -14,10 +14,9 @@ Remember: when {name} plants at a strong smell or stops to leave its mark, stop 
 - why: A Plant is {name} reading something important. Waiting lets it finish and teaches that pulling is not needed.
 
 ### tq2
-{name} lifts a leg at a lamp post. Is that the Marker?
-- [x] No, it is {name} leaving a mark; wait for it
-- [ ] Yes, so mark it with "good"
-- [ ] Yes, so give "Go Sniff" right away
+{name} lifts a leg at a lamp post. Do you mark and reward?
+- [ ] You neither use the Marker nor reward: you wait
+- [ ] You offer a treat while {name} is leaving a mark
 - why: The Marker is your "good" and its button. A dog leaving its mark is just finishing its message, so you wait.
 
 ### tq3

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, four paws: the Person crouches and strokes the Dog standing on four paws. No badges, no words -->
+  <use href="#backdrop-indoor"/>
+  <use href="#door" transform="translate(146 296) scale(1.3)"/>
+  <use href="#person-crouch-pet" transform="translate(282 322) scale(1.3)"/>
+  <use href="#dog-stand" transform="translate(436 322) scale(-1.3 1.3)"/>
+</svg>

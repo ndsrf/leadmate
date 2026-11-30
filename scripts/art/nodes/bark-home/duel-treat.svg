@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <!-- duel, treat: the Person gives a treat while the Dog barks at the window. No badges, no words -->
+  <use href="#backdrop-indoor"/>
+  <use href="#window" transform="translate(492 214) scale(1.2 1.2)"/>
+  <use href="#pigeon-peck" transform="translate(490 208) scale(1.5 1.5)"/>
+  <use href="#curtain" transform="translate(602 22) scale(0.7 1.1)"/>
+  <use href="#person-bend" transform="translate(372 322) scale(-1.25 1.25)"/>
+  <use href="#dog-bark" transform="translate(172 322) scale(1.25 1.25)"/>
+  <use href="#sound" transform="translate(262 188) rotate(-62) scale(1.1)"/>
+  <use href="#treat" transform="translate(290 222) scale(2 2)"/>
+</svg>

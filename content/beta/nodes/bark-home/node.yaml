@@ -3,6 +3,14 @@ mode: minigame
 prerequisites: []
 simulation:
   minigame: bark-home
+checkpoint:
+  - kind: duel
+    images:
+      - duel-curtain.png
+      - duel-treat.png
+    correct: 0
+  - {}
+  - {}
 exercises:
   - metric: timing
     key: node.barkhome.exercise1

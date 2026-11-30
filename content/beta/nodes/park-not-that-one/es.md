@@ -14,10 +14,9 @@ Hay una patata frita junto a la papelera y {name} la mira fijamente. ¿Qué hace
 - why: La comida no es un olor que leer. «Déjalo» antes de llegar le dice a {name} qué hacer en su lugar.
 
 ### tq2
-¿Cuándo merece la pena pulsar el premio gordo?
-- [x] Cuando {name} te mira con comida o un olor fuerte cerca
-- [ ] En cada mirada, por si acaso
-- [ ] En un camino vacío, sin nada alrededor
+¿Cuándo usas el premio gordo?
+- [ ] Cuando {name} deja la comida del camino y se gira hacia ti
+- [ ] Cuando {name} te mira en un camino sin nada alrededor
 - why: El premio gordo es para los momentos difíciles. En una mirada fácil se pierde y se acaba.
 
 ### tq3

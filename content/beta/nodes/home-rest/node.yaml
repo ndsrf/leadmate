@@ -4,6 +4,14 @@ prerequisites:
   - dog-as-dog
 simulation:
   minigame: home-rest
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-turned-away.png
+      - duel-stroking.png
+    correct: 0
+  - {}
 exercises:
   - metric: timing
     key: node.homerest.exercise1

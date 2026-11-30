@@ -14,10 +14,9 @@ Why does the Dog not learn while barking continuously?
 - why: A highly aroused Dog only pays attention to what set it off: in that state, your words are just noise.
 
 ### tq2
-The Dog barks continuously at a visitor. What do you do?
-- [x] Wait without moving or speaking
-- [ ] Repeat "quiet" louder
-- [ ] Give a treat so it stops
+The Dog barks at a visitor. What do you do?
+- [ ] You stand and wait in silence, with your arms down
+- [ ] You offer it a treat while it barks
 - why: Do not add energy: no Cues, no yelling, no treats. Wait motionlessly for it to calm down.
 
 ### tq3

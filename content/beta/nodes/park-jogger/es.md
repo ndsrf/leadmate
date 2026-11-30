@@ -17,10 +17,9 @@ En el juego, la correa larga solo se tensa al final: cuando se pone recta, suelt
 - why: Tres metros son una pista de despegue: llega al final a toda velocidad y el frenazo os sacude a los dos sin enseñarle nada útil.
 
 ### tq2
-Ves un corredor a lo lejos. ¿Qué haces primero?
-- [x] Recojo correa antes de que arranque
-- [ ] Espero a ver si {name} lo ve o no
-- [ ] Le doy toda la correa para que no tire
+Ves un corredor a lo lejos. ¿Qué haces?
+- [ ] Recoges la correa en pliegues, con {name} cerca de ti
+- [ ] Sueltas toda la correa y {name} se aleja hacia el corredor
 - why: En cuanto veas algo rápido, recoge correa pliegue a pliegue antes de que arranque: con menos correa, coge menos velocidad.
 
 ### tq3

@@ -24,10 +24,9 @@ The Dog gets on the couch. What do you do?
 - why: Walk calmly into its space without touching or speaking to it until it steps down; then point to its bed.
 
 ### tq3
-When do you greet the Dog upon arriving home?
-- [x] When all four paws are on the floor
-- [ ] As soon as it jumps, to calm it down
-- [ ] When it reaches up with its paws to be held
+You get home. When do you greet the Dog?
+- [ ] With all four paws on the floor, you crouch and stroke it
+- [ ] While it jumps up at you, you crouch and stroke it
 - why: Greet the Dog only when it is calm: if it jumps, wait without speaking; once all four paws are on the floor, greet slowly.
 
 ## exercises

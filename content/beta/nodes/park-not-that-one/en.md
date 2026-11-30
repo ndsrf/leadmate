@@ -14,10 +14,9 @@ There is a chip by the bin ahead and {name} stares at it. What do you do?
 - why: Food is not a smell to read. "Leave It" before it is reached tells {name} what to do instead.
 
 ### tq2
-When is the Jackpot worth pressing?
-- [x] When {name} looks at you with food or a strong smell near
-- [ ] On every look, to be safe
-- [ ] On an empty path, when {name} is calm
+When do you use the Jackpot?
+- [ ] When {name} turns from the food on the path to you
+- [ ] When {name} looks at you on a path with nothing around
 - why: A Jackpot is for hard moments. On an easy look it is wasted and runs out.
 
 ### tq3

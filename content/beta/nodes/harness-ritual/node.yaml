@@ -180,6 +180,14 @@ simulation:
       smoothing: 3
     endCondition:
       kind: reach-waypoint
+checkpoint:
+  - {}
+  - {}
+  - kind: duel
+    images:
+      - duel-at-chest.png
+      - duel-lowered.png
+    correct: 0
 exercises:
   - metric: poste
     key: node.harness.exercise1

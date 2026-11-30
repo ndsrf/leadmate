@@ -246,6 +246,14 @@ simulation:
       smoothing: 3
     endCondition:
       kind: reach-waypoint
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-behind-car.png
+      - duel-lamp-post.png
+    correct: 0
+  - {}
 exercises:
   - metric: timing
     key: node.scooter.exercise1

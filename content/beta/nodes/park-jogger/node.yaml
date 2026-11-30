@@ -261,6 +261,14 @@ simulation:
       smoothing: 3
     endCondition:
       kind: reach-waypoint
+checkpoint:
+  - {}
+  - kind: duel
+    images:
+      - duel-gathered.png
+      - duel-full-length.png
+    correct: 0
+  - {}
 exercises:
   - metric: poste
     key: node.jogger.exercise1
