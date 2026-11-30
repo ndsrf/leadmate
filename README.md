@@ -94,11 +94,27 @@ flowchart TD
    - **Leash Physics (`src/sim/leash.model.test.ts`):** Fuzzes hundreds of randomized 2D coordinate configurations, asserting that `tensionRatio` is strictly finite, non-negative, never `NaN`, and that tension states (`slack`, `taut`, `rigid`) partition without gaps.
    - **Learning Model (`src/shell/learning.model.test.ts`):** Simulates random generative sequences of walk debrief payloads, proving that Learning Attributes remain bounded in $[0, 1]$ and that once an attribute reaches a milestone floor ($\ge 0.33, \ge 0.66$), it can **never** regress below that floor.
 2. **Headless Verification CLI (`npm run verify:cli`):**
-   - A token-efficient Playwright wrapper (`tools/leadmate-verify/index.mjs`) that drives the simulation headlessly and outputs structured JSON snapshots:
+   - A token-efficient Playwright wrapper (`tools/leadmate-verify/index.mjs`) that drives the simulation headlessly or interactively, and inspects both the simulation and the shell app:
      ```bash
+     # Check simulation state snapshot
      npm run verify:cli -- status --snapshot
+
+     # Move freely in simulator (cardinal keys or 2D vector joystick)
+     npm run verify:cli -- move --direction forward --seconds 1.5 --snapshot
+     npm run verify:cli -- move --direction 0.5,0.5 --seconds 1.0 --snapshot
+
+     # Call cues or mark in simulator
+     npm run verify:cli -- cue --cue lets-go --snapshot
+     npm run verify:cli -- mark --snapshot
+
+     # Inspect outside the simulator (Expo web shell: local storage, dog record, UI text)
+     npm run verify:cli -- shell --snapshot
+
+     # Launch interactive play window (play with simulator or web shell)
+     npm run verify:cli -- play --target sim
+     npm run verify:cli -- play --target shell
      ```
-   - Emits clean JSON snapshots (simulation tick, reaction tier, dog mode, handler/dog positions, tension ratio) alongside optional PNG screenshots and Playwright trace ZIPs.
+   - Emits clean JSON snapshots (simulation tick, reaction tier, dog mode, handler/dog positions, distance walked, tension ratio) alongside optional PNG screenshots (`--screenshot <path>`) and Playwright trace ZIPs (`--trace <path>`).
 
 ### 4. Agent Operating Rules
 
@@ -115,7 +131,8 @@ The table below summarizes all primary `npm` scripts available in the repository
 | **Run all quality gates** | `npm run check` | Doc linting + bundle embed + typecheck + full test suite |
 | **Doc governance linting** | `npm run lint:docs` | Verifies glossary terms, persona tags, and 1:1 spec anchoring |
 | **Fast model-based tests** | `npm run test:model` | `fast-check` generative property invariant tests (`*.model.test.ts`) |
-| **Headless verification CLI** | `npm run verify:cli -- status --snapshot` | Drives simulation in headless Playwright; dumps JSON state |
+| **Headless verification CLI** | `npm run verify:cli -- status --snapshot` | Drives simulation (move, cue, mark) or shell in Playwright |
+| **Interactive play session** | `npm run verify:cli -- play --target sim` | Opens interactive window to play in simulator or web shell |
 | **Typecheck shell & bundle** | `npm run typecheck` | Validates TypeScript across Expo shell and Phaser bundle |
 | **Run unit & integration tests** | `npm test` | Runs the full Jest test suite (3,900+ tests) |
 

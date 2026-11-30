@@ -54,4 +54,41 @@ describe('leadmate-verify CLI & Contract Verification', () => {
     expect(parsedMark.console_errors).toEqual([]);
     expect(parsedMark.sim_state).not.toBeNull();
   }, 20000);
+
+  it('supports move action to freely move in simulator', () => {
+    const moveOut = execSync(`node "${CLI_PATH}" move --direction forward --seconds 0.5 --snapshot`, {
+      cwd: REPO_ROOT,
+      encoding: 'utf8',
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+    const parsedMove = JSON.parse(moveOut);
+    expect(parsedMove.status).toBe('ok');
+    expect(parsedMove.command).toBe('move');
+    expect(parsedMove.sim_state).not.toBeNull();
+    expect(parsedMove.sim_state.distance_walked).toBeGreaterThan(0);
+    expect(parsedMove.sim_state.handler).not.toBeNull();
+  }, 20000);
+
+  it('supports cue action to call cues in simulator', () => {
+    const cueOut = execSync(`node "${CLI_PATH}" cue --cue lets-go --snapshot`, {
+      cwd: REPO_ROOT,
+      encoding: 'utf8',
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+    const parsedCue = JSON.parse(cueOut);
+    expect(parsedCue.status).toBe('ok');
+    expect(parsedCue.command).toBe('cue');
+    expect(parsedCue.sim_state).not.toBeNull();
+  }, 20000);
+
+  it('supports shell command to inspect outside-the-simulator shell', () => {
+    const shellOut = execSync(`node "${CLI_PATH}" shell --snapshot`, {
+      cwd: REPO_ROOT,
+      encoding: 'utf8',
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+    const parsedShell = JSON.parse(shellOut);
+    expect(['ok', 'unreachable']).toContain(parsedShell.status);
+    expect(parsedShell.command).toBe('shell');
+  }, 20000);
 });
